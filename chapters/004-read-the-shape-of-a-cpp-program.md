@@ -1,6 +1,6 @@
 # Chapter 004 - Read the Shape of a C++ Program
 
-| Previous: [Chapter 003 - Set Up and Run a C++ Program](003-set-up-and-run-a-cpp-program.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 003 - Set Up and Run a C++ Program](003-set-up-and-run-a-cpp-program.md) | [All chapters](../README.md) | Next: [Chapter 005 - Give Each Statement a Clear Job](005-give-each-statement-a-clear-job.md) |
 | --- | --- | --- |
 
 ## The basic structure
@@ -80,5 +80,5 @@ int main() {
 
 With these values, the total is `7.5`. The line break inside the output expression is only source formatting; it does not split the output into separate lines.
 
-| Previous: [Chapter 003 - Set Up and Run a C++ Program](003-set-up-and-run-a-cpp-program.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 003 - Set Up and Run a C++ Program](003-set-up-and-run-a-cpp-program.md) | [All chapters](../README.md) | Next: [Chapter 005 - Give Each Statement a Clear Job](005-give-each-statement-a-clear-job.md) |
 | --- | --- | --- |

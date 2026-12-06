@@ -10,6 +10,7 @@ Original, beginner-friendly C++ study notes with runnable examples, solved revie
 - [Chapter 002 - Understand What C++ Can Do](chapters/002-understand-what-cpp-can-do.md)
 - [Chapter 003 - Set Up and Run a C++ Program](chapters/003-set-up-and-run-a-cpp-program.md)
 - [Chapter 004 - Read the Shape of a C++ Program](chapters/004-read-the-shape-of-a-cpp-program.md)
+- [Chapter 005 - Give Each Statement a Clear Job](chapters/005-give-each-statement-a-clear-job.md)
 
 ## Study approach
 
