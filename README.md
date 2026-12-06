@@ -134,3 +134,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 ### Classes and object-oriented design
 
 - [Chapter 090 - Model a Problem with Objects](chapters/090-model-a-problem-with-objects.md)
+- [Chapter 091 - Define a Class and Create Objects](chapters/091-define-a-class-and-create-objects.md)
