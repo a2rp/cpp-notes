@@ -182,3 +182,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 131 - Keep Names Organized with Namespaces](chapters/131-keep-names-organized-with-namespaces.md)
 - [Chapter 132 - Choose Practical Standard Library Tools](chapters/132-choose-practical-standard-library-tools.md)
 - [Chapter 133 - Combine Containers in a Small Program](chapters/133-combine-containers-in-a-small-program.md)
+- [Chapter 134 - Read Standard Library Declarations with Confidence](chapters/134-read-standard-library-declarations-with-confidence.md)
