@@ -1,6 +1,6 @@
 # Chapter 134 - Read Standard Library Declarations with Confidence
 
-| Previous: [Chapter 133 - Combine Containers in a Small Program](133-combine-containers-in-a-small-program.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 133 - Combine Containers in a Small Program](133-combine-containers-in-a-small-program.md) | [All chapters](../README.md) | Next: [Chapter 135 - Split Programs into Headers and Source Files](135-split-programs-into-headers-and-source-files.md) |
 | --- | --- | --- |
 
 ## Core idea
@@ -59,5 +59,5 @@ int main() { std::map<int, std::string> labels; auto first = labels.insert({5, "
 
 Expected result: 1 0 five
 
-| Previous: [Chapter 133 - Combine Containers in a Small Program](133-combine-containers-in-a-small-program.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 133 - Combine Containers in a Small Program](133-combine-containers-in-a-small-program.md) | [All chapters](../README.md) | Next: [Chapter 135 - Split Programs into Headers and Source Files](135-split-programs-into-headers-and-source-files.md) |
 | --- | --- | --- |
