@@ -7,6 +7,7 @@ Original, beginner-friendly C++ study notes with runnable examples, solved revie
 ### Getting oriented
 
 - [Chapter 001 - Map Your First Steps into C++](chapters/001-map-your-first-steps-into-cpp.md)
+- [Chapter 002 - Understand What C++ Can Do](chapters/002-understand-what-cpp-can-do.md)
 
 ## Study approach
 

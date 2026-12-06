@@ -1,6 +1,6 @@
 # Chapter 001 - Map Your First Steps into C++
 
-| Previous: [All chapters](../README.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [All chapters](../README.md) | [All chapters](../README.md) | Next: [Chapter 002 - Understand What C++ Can Do](002-understand-what-cpp-can-do.md) |
 | --- | --- | --- |
 
 ## What you will learn
@@ -82,5 +82,5 @@ int main() {
 
 The solution uses two output statements so each message appears on its own line. Compile it, then replace the goal with something specific you want to learn.
 
-| Previous: [All chapters](../README.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [All chapters](../README.md) | [All chapters](../README.md) | Next: [Chapter 002 - Understand What C++ Can Do](002-understand-what-cpp-can-do.md) |
 | --- | --- | --- |
