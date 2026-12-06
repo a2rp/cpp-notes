@@ -190,3 +190,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 136 - Copy and Move Objects Safely](chapters/136-copy-and-move-objects-safely.md)
 - [Chapter 137 - Choose Useful Standard Library Types](chapters/137-choose-useful-standard-library-types.md)
 - [Chapter 138 - Use Modern C++ Type and Compile-Time Tools](chapters/138-use-modern-cpp-type-and-compile-time-tools.md)
+- [Chapter 139 - Verify Programs with Warnings and Tests](chapters/139-verify-programs-with-warnings-and-tests.md)
