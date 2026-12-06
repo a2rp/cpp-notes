@@ -73,6 +73,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 047 - Check Several Cases in Order](chapters/047-check-several-cases-in-order.md)
 - [Chapter 048 - Use the Conditional Operator Carefully](chapters/048-use-the-conditional-operator-carefully.md)
 - [Chapter 049 - Place One Decision Inside Another](chapters/049-place-one-decision-inside-another.md)
+- [Chapter 050 - Combine Decisions with Logical Tests](chapters/050-combine-decisions-with-logical-tests.md)
 
 ## Study approach
 
