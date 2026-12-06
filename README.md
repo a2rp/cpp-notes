@@ -177,3 +177,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 126 - Map Labels to Values](chapters/126-map-labels-to-values.md)
 - [Chapter 127 - Look Up Values with an unordered_map](chapters/127-look-up-values-with-an-unordered-map.md)
 - [Chapter 128 - Track Membership with an unordered_set](chapters/128-track-membership-with-an-unordered-set.md)
+- [Chapter 129 - Move Through a Container with Iterators](chapters/129-move-through-a-container-with-iterators.md)
