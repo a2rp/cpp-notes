@@ -53,6 +53,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 033 - Mix Text and Numeric Values Safely](chapters/033-mix-text-and-numeric-values-safely.md)
 - [Chapter 034 - Measure the Length of a String](chapters/034-measure-the-length-of-a-string.md)
 - [Chapter 035 - Read a Character by Its Position](chapters/035-read-a-character-by-its-position.md)
+- [Chapter 036 - Write Special Characters with Escapes](chapters/036-write-special-characters-with-escapes.md)
 
 ## Study approach
 
