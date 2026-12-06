@@ -10,8 +10,7 @@ Apply this idea to **check several cases in order**. Trace the values in each ex
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int score = 84;
@@ -21,13 +20,11 @@ int main() {
 }
 ```
 
-Expected result: 
-Excellent
+Expected result: Excellent
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int choice = 2;
@@ -39,8 +36,7 @@ int main() {
 }
 ```
 
-Expected result: 
-Settings
+Expected result: Settings
 
 ## Good habits
 
@@ -51,9 +47,7 @@ Settings
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Use if and else to choose a path
-.
+1. **What is the key idea?** The example applies check several cases in order to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -69,8 +63,7 @@ check several cases in order
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int score = 84;
@@ -80,9 +73,9 @@ int main() {
 }
 ```
 
-Expected result: 
-Excellent
+Expected result: Excellent
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 046 - Handle the Alternative with else](046-handle-the-alternative-with-else.md) | [All chapters](../README.md) | Next: [Chapter 048 - Use the Conditional Operator Carefully](048-use-the-conditional-operator-carefully.md) |
 | --- | --- | --- |
+
