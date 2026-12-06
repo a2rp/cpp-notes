@@ -10,8 +10,7 @@ Apply this idea to **process array items with a loop**. Trace the values in each
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int grid[2][2] = {{1, 2}, {3, 4}};
@@ -19,13 +18,11 @@ int main() {
 }
 ```
 
-Expected result: 
-3
+Expected result: 3
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int values[] = {3, 5, 7};
@@ -35,8 +32,7 @@ int main() {
 }
 ```
 
-Expected result: 
-15
+Expected result: 15
 
 ## Good habits
 
@@ -47,9 +43,7 @@ Expected result:
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-An array stores a fixed collection of same-type elements
-.
+1. **What is the key idea?** The example applies process array items with a loop to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -65,8 +59,7 @@ process array items with a loop
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int grid[2][2] = {{1, 2}, {3, 4}};
@@ -74,9 +67,9 @@ int main() {
 }
 ```
 
-Expected result: 
-3
+Expected result: 3
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 061 - Keep Same-Type Values in an Array](061-keep-same-type-values-in-an-array.md) | [All chapters](../README.md) | Next: [Chapter 063 - Initialize an Array with Fewer Values](063-initialize-an-array-with-fewer-values.md) |
 | --- | --- | --- |
+
