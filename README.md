@@ -59,6 +59,10 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 039 - Recognize Null-Terminated Character Arrays](chapters/039-recognize-null-terminated-character-arrays.md)
 - [Chapter 040 - Convert Between Text and Numbers](chapters/040-convert-between-text-and-numbers.md)
 
+### Math and Boolean thinking
+
+- [Chapter 041 - Use Standard Math Tools](chapters/041-use-standard-math-tools.md)
+
 ## Study approach
 
 Read in order, type examples into a C++ source file, compile and run them, and attempt each exercise before reading its solution.
