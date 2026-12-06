@@ -76,6 +76,10 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 050 - Combine Decisions with Logical Tests](chapters/050-combine-decisions-with-logical-tests.md)
 - [Chapter 051 - Turn a Practical Rule into a Decision](chapters/051-turn-a-practical-rule-into-a-decision.md)
 
+### Loops and repetition
+
+- [Chapter 052 - Choose Among Fixed Menu Options](chapters/052-choose-among-fixed-menu-options.md)
+
 ## Study approach
 
 Read in order, type examples into a C++ source file, compile and run them, and attempt each exercise before reading its solution.
