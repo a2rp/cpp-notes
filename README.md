@@ -74,6 +74,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 048 - Use the Conditional Operator Carefully](chapters/048-use-the-conditional-operator-carefully.md)
 - [Chapter 049 - Place One Decision Inside Another](chapters/049-place-one-decision-inside-another.md)
 - [Chapter 050 - Combine Decisions with Logical Tests](chapters/050-combine-decisions-with-logical-tests.md)
+- [Chapter 051 - Turn a Practical Rule into a Decision](chapters/051-turn-a-practical-rule-into-a-decision.md)
 
 ## Study approach
 
