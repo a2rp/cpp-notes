@@ -120,3 +120,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 077 - Break a Program into Reusable Functions](chapters/077-break-a-program-into-reusable-functions.md)
 - [Chapter 078 - Pass Information into a Function](chapters/078-pass-information-into-a-function.md)
 - [Chapter 079 - Give Parameters Useful Defaults](chapters/079-give-parameters-useful-defaults.md)
+- [Chapter 080 - Coordinate Multiple Function Inputs](chapters/080-coordinate-multiple-function-inputs.md)
