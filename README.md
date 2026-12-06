@@ -189,3 +189,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 135 - Split Programs into Headers and Source Files](chapters/135-split-programs-into-headers-and-source-files.md)
 - [Chapter 136 - Copy and Move Objects Safely](chapters/136-copy-and-move-objects-safely.md)
 - [Chapter 137 - Choose Useful Standard Library Types](chapters/137-choose-useful-standard-library-types.md)
+- [Chapter 138 - Use Modern C++ Type and Compile-Time Tools](chapters/138-use-modern-cpp-type-and-compile-time-tools.md)
