@@ -80,6 +80,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 
 - [Chapter 052 - Choose Among Fixed Menu Options](chapters/052-choose-among-fixed-menu-options.md)
 - [Chapter 053 - Repeat Work While a Condition Holds](chapters/053-repeat-work-while-a-condition-holds.md)
+- [Chapter 054 - Run a Loop at Least Once](chapters/054-run-a-loop-at-least-once.md)
 
 ## Study approach
 
