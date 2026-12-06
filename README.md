@@ -157,3 +157,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 
 - [Chapter 109 - Persist Data in Files](chapters/109-persist-data-in-files.md)
 - [Chapter 110 - Represent and Format Dates](chapters/110-represent-and-format-dates.md)
+- [Chapter 111 - Recognize Compile-Time and Runtime Errors](chapters/111-recognize-compile-time-and-runtime-errors.md)
