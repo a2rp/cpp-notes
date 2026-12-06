@@ -130,3 +130,7 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 087 - Understand Local and Global Scope](chapters/087-understand-local-and-global-scope.md)
 - [Chapter 088 - Solve a Problem by Calling the Function Again](chapters/088-solve-a-problem-by-calling-the-function-again.md)
 - [Chapter 089 - Create a Small Lambda Function](chapters/089-create-a-small-lambda-function.md)
+
+### Classes and object-oriented design
+
+- [Chapter 090 - Model a Problem with Objects](chapters/090-model-a-problem-with-objects.md)
