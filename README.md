@@ -163,3 +163,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 114 - Reject Invalid Input Before Use](chapters/114-reject-invalid-input-before-use.md)
 - [Chapter 115 - Plan a Program Before Coding](chapters/115-plan-a-program-before-coding.md)
 - [Chapter 116 - Turn Requirements into Clear Logic](chapters/116-turn-requirements-into-clear-logic.md)
+- [Chapter 117 - Test Cases That Reveal Mistakes](chapters/117-test-cases-that-reveal-mistakes.md)
