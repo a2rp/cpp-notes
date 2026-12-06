@@ -49,13 +49,10 @@ Expected result: 15
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-3
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 3.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-process array items with a loop
+## Solved coding challenge: Demonstrate process array items with a loop
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -72,4 +69,5 @@ Expected result: 3
 
 | Previous: [Chapter 061 - Keep Same-Type Values in an Array](061-keep-same-type-values-in-an-array.md) | [All chapters](../README.md) | Next: [Chapter 063 - Initialize an Array with Fewer Values](063-initialize-an-array-with-fewer-values.md) |
 | --- | --- | --- |
+
 

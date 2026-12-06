@@ -48,13 +48,10 @@ Expected result: 14 20
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-15 true
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 15 true.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-understand the order of operations
+## Solved coding challenge: Demonstrate understand the order of operations
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -73,4 +70,5 @@ Expected result: 15 true
 
 | Previous: [Chapter 028 - Combine Conditions with Logical Operators](028-combine-conditions-with-logical-operators.md) | [All chapters](../README.md) | Next: [Chapter 030 - Convert Values Between Types](030-convert-values-between-types.md) |
 | --- | --- | --- |
+
 

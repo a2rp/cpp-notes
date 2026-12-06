@@ -50,13 +50,10 @@ Expected result: c e
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-C++ Notes 9
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: C++ Notes 9.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-recognize null-terminated character arrays
+## Solved coding challenge: Demonstrate recognize null-terminated character arrays
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -75,4 +72,5 @@ Expected result: C++ Notes 9
 
 | Previous: [Chapter 038 - Use the Standard Namespace Explicitly](038-use-the-standard-namespace-explicitly.md) | [All chapters](../README.md) | Next: [Chapter 040 - Convert Between Text and Numbers](040-convert-between-text-and-numbers.md) |
 | --- | --- | --- |
+
 

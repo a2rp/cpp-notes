@@ -48,13 +48,10 @@ Expected result: 1 2 3
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-3 2 1 Go!
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 3 2 1 Go!.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-automate a repeated calculation
+## Solved coding challenge: Demonstrate automate a repeated calculation
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -72,4 +69,5 @@ Expected result: 3 2 1 Go!
 
 | Previous: [Chapter 058 - Visit Every Item with a Range Loop](058-visit-every-item-with-a-range-loop.md) | [All chapters](../README.md) | Next: [Chapter 060 - Stop a Loop When the Goal Is Reached](060-stop-a-loop-when-the-goal-is-reached.md) |
 | --- | --- | --- |
+
 

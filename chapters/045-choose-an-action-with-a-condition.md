@@ -53,13 +53,10 @@ Expected result: Settings
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-Excellent
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: Excellent.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-choose an action with a condition
+## Solved coding challenge: Demonstrate choose an action with a condition
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -78,4 +75,5 @@ Expected result: Excellent
 
 | Previous: [Chapter 044 - Use Boolean Values in Simple Rules](044-use-boolean-values-in-simple-rules.md) | [All chapters](../README.md) | Next: [Chapter 046 - Handle the Alternative with else](046-handle-the-alternative-with-else.md) |
 | --- | --- | --- |
+
 

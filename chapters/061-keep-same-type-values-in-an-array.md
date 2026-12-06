@@ -49,13 +49,10 @@ Expected result: 3
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-15
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 15.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-keep same-type values in an array
+## Solved coding challenge: Demonstrate keep same-type values in an array
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -74,4 +71,5 @@ Expected result: 15
 
 | Previous: [Chapter 060 - Stop a Loop When the Goal Is Reached](060-stop-a-loop-when-the-goal-is-reached.md) | [All chapters](../README.md) | Next: [Chapter 062 - Process Array Items with a Loop](062-process-array-items-with-a-loop.md) |
 | --- | --- | --- |
+
 

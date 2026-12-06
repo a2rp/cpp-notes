@@ -51,13 +51,10 @@ Expected result: 95
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-22
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 22.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-read an object through a pointer
+## Solved coding challenge: Demonstrate read an object through a pointer
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -76,4 +73,5 @@ Expected result: 22
 
 | Previous: [Chapter 071 - Store an Address in a Pointer](071-store-an-address-in-a-pointer.md) | [All chapters](../README.md) | Next: [Chapter 073 - Modify an Object Through a Pointer](073-modify-an-object-through-a-pointer.md) |
 | --- | --- | --- |
+
 

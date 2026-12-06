@@ -50,13 +50,10 @@ Expected result: C++ Notes 9
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-c e
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: c e.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-convert between text and numbers
+## Solved coding challenge: Demonstrate convert between text and numbers
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -74,4 +71,5 @@ Expected result: c e
 
 | Previous: [Chapter 039 - Recognize Null-Terminated Character Arrays](039-recognize-null-terminated-character-arrays.md) | [All chapters](../README.md) | Next: [Chapter 041 - Use Standard Math Tools](041-use-standard-math-tools.md) |
 | --- | --- | --- |
+
 

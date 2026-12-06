@@ -48,13 +48,10 @@ Expected result: 3 2 1 Go!
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-1 2 3
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 1 2 3.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-count repetitions with a for loop
+## Solved coding challenge: Demonstrate count repetitions with a for loop
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -71,4 +68,5 @@ Expected result: 1 2 3
 
 | Previous: [Chapter 055 - Repeat a Practical Task Until It Ends](055-repeat-a-practical-task-until-it-ends.md) | [All chapters](../README.md) | Next: [Chapter 057 - Build a Grid with Nested Loops](057-build-a-grid-with-nested-loops.md) |
 | --- | --- | --- |
+
 

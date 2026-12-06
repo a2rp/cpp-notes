@@ -49,13 +49,10 @@ Expected result: 15
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-3
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 3.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-organize values in a two-dimensional array
+## Solved coding challenge: Demonstrate organize values in a two-dimensional array
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -72,4 +69,5 @@ Expected result: 3
 
 | Previous: [Chapter 065 - Use an Array for a Small Collection](065-use-an-array-for-a-small-collection.md) | [All chapters](../README.md) | Next: [Chapter 067 - Group Related Fields in a Structure](067-group-related-fields-in-a-structure.md) |
 | --- | --- | --- |
+
 

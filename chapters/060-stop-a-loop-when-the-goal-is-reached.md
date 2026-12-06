@@ -48,13 +48,10 @@ Expected result: 3 2 1 Go!
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-1 2 3
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 1 2 3.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-stop a loop when the goal is reached
+## Solved coding challenge: Demonstrate stop a loop when the goal is reached
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -71,4 +68,5 @@ Expected result: 1 2 3
 
 | Previous: [Chapter 059 - Automate a Repeated Calculation](059-automate-a-repeated-calculation.md) | [All chapters](../README.md) | Next: [Chapter 061 - Keep Same-Type Values in an Array](061-keep-same-type-values-in-an-array.md) |
 | --- | --- | --- |
+
 

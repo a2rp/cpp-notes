@@ -51,13 +51,10 @@ Expected result: Asha 3 4.5
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-B true
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: B true.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-convert values between types
+## Solved coding challenge: Demonstrate convert values between types
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -75,4 +72,5 @@ Expected result: B true
 
 | Previous: [Chapter 029 - Understand the Order of Operations](029-understand-the-order-of-operations.md) | [All chapters](../README.md) | Next: [Chapter 031 - Build and Inspect Text with std::string](031-build-and-inspect-text-with-std-string.md) |
 | --- | --- | --- |
+
 

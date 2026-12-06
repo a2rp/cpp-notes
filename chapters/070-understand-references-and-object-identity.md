@@ -51,13 +51,10 @@ Expected result: 95
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-22
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 22.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-understand references and object identity
+## Solved coding challenge: Demonstrate understand references and object identity
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -76,4 +73,5 @@ Expected result: 22
 
 | Previous: [Chapter 069 - Give a Variable Another Name with a Reference](069-give-a-variable-another-name-with-a-reference.md) | [All chapters](../README.md) | Next: [Chapter 071 - Store an Address in a Pointer](071-store-an-address-in-a-pointer.md) |
 | --- | --- | --- |
+
 

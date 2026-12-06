@@ -53,13 +53,10 @@ Expected result: Excellent
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-Settings
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: Settings.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-handle the alternative with else
+## Solved coding challenge: Demonstrate handle the alternative with else
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -80,4 +77,5 @@ Expected result: Settings
 
 | Previous: [Chapter 045 - Choose an Action with a Condition](045-choose-an-action-with-a-condition.md) | [All chapters](../README.md) | Next: [Chapter 047 - Check Several Cases in Order](047-check-several-cases-in-order.md) |
 | --- | --- | --- |
+
 

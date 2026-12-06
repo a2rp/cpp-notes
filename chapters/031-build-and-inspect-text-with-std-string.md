@@ -50,13 +50,10 @@ Expected result: c e
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-C++ Notes 9
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: C++ Notes 9.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-build and inspect text with std::string
+## Solved coding challenge: Demonstrate build and inspect text with std::string
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -75,4 +72,5 @@ Expected result: C++ Notes 9
 
 | Previous: [Chapter 030 - Convert Values Between Types](030-convert-values-between-types.md) | [All chapters](../README.md) | Next: [Chapter 032 - Join Text into Useful Messages](032-join-text-into-useful-messages.md) |
 | --- | --- | --- |
+
 

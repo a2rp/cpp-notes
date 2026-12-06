@@ -50,13 +50,10 @@ Expected result: 90
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-7
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 7.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-allocate an object with new carefully
+## Solved coding challenge: Demonstrate allocate an object with new carefully
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -75,4 +72,5 @@ Expected result: 7
 
 | Previous: [Chapter 074 - Understand the Lifetime of Dynamic Objects](074-understand-the-lifetime-of-dynamic-objects.md) | [All chapters](../README.md) | Next: [Chapter 076 - Manage Ownership with Smart Pointers](076-manage-ownership-with-smart-pointers.md) |
 | --- | --- | --- |
+
 

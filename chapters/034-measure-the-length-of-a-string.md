@@ -50,13 +50,10 @@ Expected result: C++ Notes 9
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-c e
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: c e.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-measure the length of a string
+## Solved coding challenge: Demonstrate measure the length of a string
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -74,4 +71,5 @@ Expected result: c e
 
 | Previous: [Chapter 033 - Mix Text and Numeric Values Safely](033-mix-text-and-numeric-values-safely.md) | [All chapters](../README.md) | Next: [Chapter 035 - Read a Character by Its Position](035-read-a-character-by-its-position.md) |
 | --- | --- | --- |
+
 

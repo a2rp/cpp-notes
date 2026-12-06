@@ -53,13 +53,10 @@ Expected result: Excellent
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-Settings
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: Settings.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-choose among fixed menu options
+## Solved coding challenge: Demonstrate choose among fixed menu options
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -80,4 +77,5 @@ Expected result: Settings
 
 | Previous: [Chapter 051 - Turn a Practical Rule into a Decision](051-turn-a-practical-rule-into-a-decision.md) | [All chapters](../README.md) | Next: [Chapter 053 - Repeat Work While a Condition Holds](053-repeat-work-while-a-condition-holds.md) |
 | --- | --- | --- |
+
 

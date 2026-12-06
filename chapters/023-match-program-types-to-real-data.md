@@ -51,13 +51,10 @@ Expected result: B true
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-Asha 3 4.5
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: Asha 3 4.5.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-match program types to real data
+## Solved coding challenge: Demonstrate match program types to real data
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -77,4 +74,5 @@ Expected result: Asha 3 4.5
 
 | Previous: [Chapter 022 - Let the Compiler Deduce a Local Type](022-let-the-compiler-deduce-a-local-type.md) | [All chapters](../README.md) | Next: [Chapter 024 - Combine Values with C++ Operators](024-combine-values-with-c-operators.md) |
 | --- | --- | --- |
+
 

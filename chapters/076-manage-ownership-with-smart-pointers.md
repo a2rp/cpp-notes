@@ -50,13 +50,10 @@ Expected result: 7
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-90
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 90.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-manage ownership with smart pointers
+## Solved coding challenge: Demonstrate manage ownership with smart pointers
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -74,4 +71,5 @@ Expected result: 90
 
 | Previous: [Chapter 075 - Allocate an Object with new Carefully](075-allocate-an-object-with-new-carefully.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
 | --- | --- | --- |
+
 

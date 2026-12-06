@@ -48,13 +48,10 @@ Expected result: true
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-true
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: true.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-represent conditions as boolean values
+## Solved coding challenge: Demonstrate represent conditions as boolean values
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -71,4 +68,5 @@ Expected result: true
 
 | Previous: [Chapter 041 - Use Standard Math Tools](041-use-standard-math-tools.md) | [All chapters](../README.md) | Next: [Chapter 043 - Build Boolean Expressions](043-build-boolean-expressions.md) |
 | --- | --- | --- |
+
 

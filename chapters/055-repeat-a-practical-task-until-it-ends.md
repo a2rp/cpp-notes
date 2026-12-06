@@ -48,13 +48,10 @@ Expected result: 1 2 3
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-3 2 1 Go!
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 3 2 1 Go!.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-repeat a practical task until it ends
+## Solved coding challenge: Demonstrate repeat a practical task until it ends
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -72,4 +69,5 @@ Expected result: 3 2 1 Go!
 
 | Previous: [Chapter 054 - Run a Loop at Least Once](054-run-a-loop-at-least-once.md) | [All chapters](../README.md) | Next: [Chapter 056 - Count Repetitions with a for Loop](056-count-repetitions-with-a-for-loop.md) |
 | --- | --- | --- |
+
 

@@ -50,13 +50,10 @@ Expected result: Field Notes 80
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-1
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 1.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-represent named choices with an enumeration
+## Solved coding challenge: Demonstrate represent named choices with an enumeration
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -74,4 +71,5 @@ Expected result: 1
 
 | Previous: [Chapter 067 - Group Related Fields in a Structure](067-group-related-fields-in-a-structure.md) | [All chapters](../README.md) | Next: [Chapter 069 - Give a Variable Another Name with a Reference](069-give-a-variable-another-name-with-a-reference.md) |
 | --- | --- | --- |
+
 

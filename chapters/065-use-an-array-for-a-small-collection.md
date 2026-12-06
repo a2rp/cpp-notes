@@ -49,13 +49,10 @@ Expected result: 3
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-15
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 15.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-use an array for a small collection
+## Solved coding challenge: Demonstrate use an array for a small collection
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -74,4 +71,5 @@ Expected result: 15
 
 | Previous: [Chapter 064 - Find the Number of Array Elements](064-find-the-number-of-array-elements.md) | [All chapters](../README.md) | Next: [Chapter 066 - Organize Values in a Two-Dimensional Array](066-organize-values-in-a-two-dimensional-array.md) |
 | --- | --- | --- |
+
 

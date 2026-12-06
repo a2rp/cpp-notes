@@ -53,13 +53,10 @@ Expected result: Excellent
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-Settings
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: Settings.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-use the conditional operator carefully
+## Solved coding challenge: Demonstrate use the conditional operator carefully
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -80,4 +77,5 @@ Expected result: Settings
 
 | Previous: [Chapter 047 - Check Several Cases in Order](047-check-several-cases-in-order.md) | [All chapters](../README.md) | Next: [Chapter 049 - Place One Decision Inside Another](049-place-one-decision-inside-another.md) |
 | --- | --- | --- |
+
 

@@ -51,13 +51,10 @@ Expected result: Reads and greets the full line entered by the user.
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-Reads and greets the full line entered by the user.
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: Reads and greets the full line entered by the user..
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-read a full line of text
+## Solved coding challenge: Demonstrate read a full line of text
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -76,4 +73,5 @@ Expected result: Reads and greets the full line entered by the user.
 
 | Previous: [Chapter 036 - Write Special Characters with Escapes](036-write-special-characters-with-escapes.md) | [All chapters](../README.md) | Next: [Chapter 038 - Use the Standard Namespace Explicitly](038-use-the-standard-namespace-explicitly.md) |
 | --- | --- | --- |
+
 

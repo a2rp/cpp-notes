@@ -51,13 +51,10 @@ Expected result: 22
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-95
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 95.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-give a variable another name with a reference
+## Solved coding challenge: Demonstrate give a variable another name with a reference
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -76,4 +73,5 @@ Expected result: 95
 
 | Previous: [Chapter 068 - Represent Named Choices with an Enumeration](068-represent-named-choices-with-an-enumeration.md) | [All chapters](../README.md) | Next: [Chapter 070 - Understand References and Object Identity](070-understand-references-and-object-identity.md) |
 | --- | --- | --- |
+
 

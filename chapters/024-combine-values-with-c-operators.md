@@ -48,13 +48,10 @@ Expected result: 15 true
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-14 20
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 14 20.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-combine values with c++ operators
+## Solved coding challenge: Demonstrate combine values with c++ operators
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -70,4 +67,5 @@ Expected result: 14 20
 
 | Previous: [Chapter 023 - Match Program Types to Real Data](023-match-program-types-to-real-data.md) | [All chapters](../README.md) | Next: [Chapter 025 - Calculate with Arithmetic Operators](025-calculate-with-arithmetic-operators.md) |
 | --- | --- | --- |
+
 

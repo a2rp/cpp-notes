@@ -53,13 +53,10 @@ Expected result: Settings
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-Excellent
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: Excellent.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-place one decision inside another
+## Solved coding challenge: Demonstrate place one decision inside another
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -78,4 +75,5 @@ Expected result: Excellent
 
 | Previous: [Chapter 048 - Use the Conditional Operator Carefully](048-use-the-conditional-operator-carefully.md) | [All chapters](../README.md) | Next: [Chapter 050 - Combine Decisions with Logical Tests](050-combine-decisions-with-logical-tests.md) |
 | --- | --- | --- |
+
 

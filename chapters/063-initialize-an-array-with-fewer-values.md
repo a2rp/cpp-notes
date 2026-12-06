@@ -49,13 +49,10 @@ Expected result: 3
 
 ## Solved exercises
 
-1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 
-15
-.
+1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 15.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate 
-initialize an array with fewer values
+## Solved coding challenge: Demonstrate initialize an array with fewer values
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -74,4 +71,5 @@ Expected result: 15
 
 | Previous: [Chapter 062 - Process Array Items with a Loop](062-process-array-items-with-a-loop.md) | [All chapters](../README.md) | Next: [Chapter 064 - Find the Number of Array Elements](064-find-the-number-of-array-elements.md) |
 | --- | --- | --- |
+
 
