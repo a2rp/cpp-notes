@@ -66,6 +66,10 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 043 - Build Boolean Expressions](chapters/043-build-boolean-expressions.md)
 - [Chapter 044 - Use Boolean Values in Simple Rules](chapters/044-use-boolean-values-in-simple-rules.md)
 
+### Decisions
+
+- [Chapter 045 - Choose an Action with a Condition](chapters/045-choose-an-action-with-a-condition.md)
+
 ## Study approach
 
 Read in order, type examples into a C++ source file, compile and run them, and attempt each exercise before reading its solution.
