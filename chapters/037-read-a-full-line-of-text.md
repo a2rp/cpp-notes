@@ -10,8 +10,7 @@ Apply this idea to **read a full line of text**. Trace the values in each expres
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -21,13 +20,11 @@ int main() {
 }
 ```
 
-Expected result: 
-Reads and greets the full line entered by the user.
+Expected result: Reads and greets the full line entered by the user.
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -37,8 +34,7 @@ int main() {
 }
 ```
 
-Expected result: 
-Reads and greets the full line entered by the user.
+Expected result: Reads and greets the full line entered by the user.
 
 ## Good habits
 
@@ -49,9 +45,7 @@ Reads and greets the full line entered by the user.
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Use std::cin for whitespace-separated values and std::getline for a complete line
-.
+1. **What is the key idea?** The example applies read a full line of text to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -67,8 +61,7 @@ read a full line of text
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -78,9 +71,9 @@ int main() {
 }
 ```
 
-Expected result: 
-Reads and greets the full line entered by the user.
+Expected result: Reads and greets the full line entered by the user.
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 036 - Write Special Characters with Escapes](036-write-special-characters-with-escapes.md) | [All chapters](../README.md) | Next: [Chapter 038 - Use the Standard Namespace Explicitly](038-use-the-standard-namespace-explicitly.md) |
 | --- | --- | --- |
+
