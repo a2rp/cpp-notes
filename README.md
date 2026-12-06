@@ -51,6 +51,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 031 - Build and Inspect Text with std::string](chapters/031-build-and-inspect-text-with-std-string.md)
 - [Chapter 032 - Join Text into Useful Messages](chapters/032-join-text-into-useful-messages.md)
 - [Chapter 033 - Mix Text and Numeric Values Safely](chapters/033-mix-text-and-numeric-values-safely.md)
+- [Chapter 034 - Measure the Length of a String](chapters/034-measure-the-length-of-a-string.md)
 
 ## Study approach
 
