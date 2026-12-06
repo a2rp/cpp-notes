@@ -10,8 +10,7 @@ Apply this idea to **allocate an object with new carefully**. Trace the values i
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <memory>
 int main() {
@@ -21,13 +20,11 @@ int main() {
 }
 ```
 
-Expected result: 
-7
+Expected result: 7
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <memory>
 int main() {
@@ -36,8 +33,7 @@ int main() {
 }
 ```
 
-Expected result: 
-90
+Expected result: 90
 
 ## Good habits
 
@@ -48,9 +44,7 @@ Expected result:
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Dynamic allocation creates objects whose lifetime is controlled at runtime
-.
+1. **What is the key idea?** The example applies allocate an object with new carefully to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -66,8 +60,7 @@ allocate an object with new carefully
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <memory>
 int main() {
@@ -77,9 +70,9 @@ int main() {
 }
 ```
 
-Expected result: 
-7
+Expected result: 7
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 074 - Understand the Lifetime of Dynamic Objects](074-understand-the-lifetime-of-dynamic-objects.md) | [All chapters](../README.md) | Next: [Chapter 076 - Manage Ownership with Smart Pointers](076-manage-ownership-with-smart-pointers.md) |
 | --- | --- | --- |
+
