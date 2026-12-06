@@ -86,6 +86,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 057 - Build a Grid with Nested Loops](chapters/057-build-a-grid-with-nested-loops.md)
 - [Chapter 058 - Visit Every Item with a Range Loop](chapters/058-visit-every-item-with-a-range-loop.md)
 - [Chapter 059 - Automate a Repeated Calculation](chapters/059-automate-a-repeated-calculation.md)
+- [Chapter 060 - Stop a Loop When the Goal Is Reached](chapters/060-stop-a-loop-when-the-goal-is-reached.md)
 
 ## Study approach
 
