@@ -49,6 +49,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 ### Text handling
 
 - [Chapter 031 - Build and Inspect Text with std::string](chapters/031-build-and-inspect-text-with-std-string.md)
+- [Chapter 032 - Join Text into Useful Messages](chapters/032-join-text-into-useful-messages.md)
 
 ## Study approach
 
