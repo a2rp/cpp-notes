@@ -1,6 +1,6 @@
 # Chapter 003 - Set Up and Run a C++ Program
 
-| Previous: [Chapter 002 - Understand What C++ Can Do](002-understand-what-cpp-can-do.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 002 - Understand What C++ Can Do](002-understand-what-cpp-can-do.md) | [All chapters](../README.md) | Next: [Chapter 004 - Read the Shape of a C++ Program](004-read-the-shape-of-a-cpp-program.md) |
 | --- | --- | --- |
 
 ## Your first build
@@ -74,5 +74,5 @@ int main() {
 
 Compile the file, run it, then edit the project name and rebuild. Rebuilding after edits ensures that you are testing the newest source.
 
-| Previous: [Chapter 002 - Understand What C++ Can Do](002-understand-what-cpp-can-do.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 002 - Understand What C++ Can Do](002-understand-what-cpp-can-do.md) | [All chapters](../README.md) | Next: [Chapter 004 - Read the Shape of a C++ Program](004-read-the-shape-of-a-cpp-program.md) |
 | --- | --- | --- |
