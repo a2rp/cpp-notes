@@ -10,8 +10,7 @@ Apply this idea to **group related fields in a structure**. Trace the values in 
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 struct Book { std::string title; int pages; };
@@ -21,13 +20,11 @@ int main() {
 }
 ```
 
-Expected result: 
-Field Notes 80
+Expected result: Field Notes 80
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 enum class Signal { red, yellow, green };
 int main() {
@@ -36,8 +33,7 @@ int main() {
 }
 ```
 
-Expected result: 
-1
+Expected result: 1
 
 ## Good habits
 
@@ -48,9 +44,7 @@ Expected result:
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-A struct groups fields that describe one record
-.
+1. **What is the key idea?** The example applies group related fields in a structure to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -66,8 +60,7 @@ group related fields in a structure
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 struct Book { std::string title; int pages; };
@@ -77,9 +70,9 @@ int main() {
 }
 ```
 
-Expected result: 
-Field Notes 80
+Expected result: Field Notes 80
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 066 - Organize Values in a Two-Dimensional Array](066-organize-values-in-a-two-dimensional-array.md) | [All chapters](../README.md) | Next: [Chapter 068 - Represent Named Choices with an Enumeration](068-represent-named-choices-with-an-enumeration.md) |
 | --- | --- | --- |
+
