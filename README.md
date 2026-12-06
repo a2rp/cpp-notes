@@ -156,3 +156,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 ### Files, dates, and reliable programs
 
 - [Chapter 109 - Persist Data in Files](chapters/109-persist-data-in-files.md)
+- [Chapter 110 - Represent and Format Dates](chapters/110-represent-and-format-dates.md)
