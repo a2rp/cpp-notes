@@ -62,6 +62,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 ### Math and Boolean thinking
 
 - [Chapter 041 - Use Standard Math Tools](chapters/041-use-standard-math-tools.md)
+- [Chapter 042 - Represent Conditions as Boolean Values](chapters/042-represent-conditions-as-boolean-values.md)
 
 ## Study approach
 
