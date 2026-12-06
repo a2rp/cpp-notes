@@ -123,3 +123,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 080 - Coordinate Multiple Function Inputs](chapters/080-coordinate-multiple-function-inputs.md)
 - [Chapter 081 - Return a Result to the Caller](chapters/081-return-a-result-to-the-caller.md)
 - [Chapter 082 - Let a Function Update a Caller's Value](chapters/082-let-a-function-update-a-callers-value.md)
+- [Chapter 083 - Pass Array Data into a Function](chapters/083-pass-array-data-into-a-function.md)
