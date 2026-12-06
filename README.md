@@ -168,3 +168,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 
 ### Containers and standard library
 - [Chapter 119 - Choose a Container for the Job](chapters/119-choose-a-container-for-the-job.md)
+- [Chapter 120 - Store a Growable Sequence with vector](chapters/120-store-a-growable-sequence-with-vector.md)
