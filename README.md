@@ -97,6 +97,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 065 - Use an Array for a Small Collection](chapters/065-use-an-array-for-a-small-collection.md)
 - [Chapter 066 - Organize Values in a Two-Dimensional Array](chapters/066-organize-values-in-a-two-dimensional-array.md)
 - [Chapter 067 - Group Related Fields in a Structure](chapters/067-group-related-fields-in-a-structure.md)
+- [Chapter 068 - Represent Named Choices with an Enumeration](chapters/068-represent-named-choices-with-an-enumeration.md)
 
 ## Study approach
 
