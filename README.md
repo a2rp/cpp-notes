@@ -57,6 +57,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 037 - Read a Full Line of Text](chapters/037-read-a-full-line-of-text.md)
 - [Chapter 038 - Use the Standard Namespace Explicitly](chapters/038-use-the-standard-namespace-explicitly.md)
 - [Chapter 039 - Recognize Null-Terminated Character Arrays](chapters/039-recognize-null-terminated-character-arrays.md)
+- [Chapter 040 - Convert Between Text and Numbers](chapters/040-convert-between-text-and-numbers.md)
 
 ## Study approach
 
