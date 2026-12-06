@@ -10,8 +10,7 @@ Apply this idea to **write special characters with escapes**. Trace the values i
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -20,13 +19,11 @@ int main() {
 }
 ```
 
-Expected result: 
-c e
+Expected result: c e
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -36,8 +33,7 @@ int main() {
 }
 ```
 
-Expected result: 
-C++ Notes 9
+Expected result: C++ Notes 9
 
 ## Good habits
 
@@ -48,9 +44,7 @@ C++ Notes 9
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Use std::string for everyday text
-.
+1. **What is the key idea?** The example applies write special characters with escapes to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -66,8 +60,7 @@ write special characters with escapes
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -76,9 +69,9 @@ int main() {
 }
 ```
 
-Expected result: 
-c e
+Expected result: c e
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 035 - Read a Character by Its Position](035-read-a-character-by-its-position.md) | [All chapters](../README.md) | Next: [Chapter 037 - Read a Full Line of Text](037-read-a-full-line-of-text.md) |
 | --- | --- | --- |
+
