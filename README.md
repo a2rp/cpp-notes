@@ -1,3 +1,13 @@
-﻿# C++ Notes
+# C++ Notes
 
-Personal C++ notes repository. Learning content and organization will be added according to the planned scope.
+Original, beginner-friendly C++ study notes with runnable examples, solved review questions, exercises, and coding challenges.
+
+## Chapters
+
+### Getting oriented
+
+- [Chapter 001 - Map Your First Steps into C++](chapters/001-map-your-first-steps-into-cpp.md)
+
+## Study approach
+
+Read each chapter in order, type the examples into your own `.cpp` file, compile them, and then compare your work with the solved exercises and challenge.
