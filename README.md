@@ -1,6 +1,8 @@
 # C++ Notes
 
-Original beginner-friendly C++ study notes with examples, solved questions, exercises, and coding challenges.
+Follow this beginner-friendly C++ learning path from your first program to practical program design. The chapters build gradually through core syntax, data and control flow, functions, classes, pointers and resource ownership, files, exceptions, containers, algorithms, modern C++ features, and testing.
+
+Each chapter includes original explanations, worked examples, solved review questions, exercises, and a coding challenge. Study in order, type the examples yourself, and try changing the inputs to see how the output changes. Examples note when they require a newer C++ standard.
 
 ## Chapters
 
