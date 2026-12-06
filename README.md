@@ -1,6 +1,6 @@
-# C++ Notes
+﻿# C++ Notes
 
-Original, beginner-friendly C++ study notes with runnable examples, solved review questions, exercises, and coding challenges.
+Original beginner-friendly C++ study notes with examples, solved questions, exercises, and coding challenges.
 
 ## Chapters
 
@@ -9,9 +9,33 @@ Original, beginner-friendly C++ study notes with runnable examples, solved revie
 - [Chapter 001 - Map Your First Steps into C++](chapters/001-map-your-first-steps-into-cpp.md)
 - [Chapter 002 - Understand What C++ Can Do](chapters/002-understand-what-cpp-can-do.md)
 - [Chapter 003 - Set Up and Run a C++ Program](chapters/003-set-up-and-run-a-cpp-program.md)
+
+### Program building blocks
+
 - [Chapter 004 - Read the Shape of a C++ Program](chapters/004-read-the-shape-of-a-cpp-program.md)
 - [Chapter 005 - Give Each Statement a Clear Job](chapters/005-give-each-statement-a-clear-job.md)
+- [Chapter 006 - Send Useful Messages to the Console](chapters/006-send-useful-messages-to-the-console.md)
+- [Chapter 007 - Display Numbers and Calculated Results](chapters/007-display-numbers-and-calculated-results.md)
+- [Chapter 008 - Shape Console Output with New Lines](chapters/008-shape-console-output-with-new-lines.md)
+- [Chapter 009 - Leave Helpful Notes in Source Code](chapters/009-leave-helpful-notes-in-source-code.md)
+- [Chapter 010 - Store Information in Named Variables](chapters/010-store-information-in-named-variables.md)
+- [Chapter 011 - Declare Related Values Clearly](chapters/011-declare-related-values-clearly.md)
+- [Chapter 012 - Choose Clear and Valid Variable Names](chapters/012-choose-clear-and-valid-variable-names.md)
+- [Chapter 013 - Protect Values That Should Not Change](chapters/013-protect-values-that-should-not-change.md)
+- [Chapter 014 - Model Everyday Information with Variables](chapters/014-model-everyday-information-with-variables.md)
+- [Chapter 015 - Read Values Typed by the User](chapters/015-read-values-typed-by-the-user.md)
+
+### Values and types
+
+- [Chapter 016 - Choose a Type That Matches the Value](chapters/016-choose-a-type-that-matches-the-value.md)
+- [Chapter 017 - Select Integer Types for Whole Numbers](chapters/017-select-integer-types-for-whole-numbers.md)
+- [Chapter 018 - Represent Decimal Measurements Carefully](chapters/018-represent-decimal-measurements-carefully.md)
+- [Chapter 019 - Store True-or-False Results](chapters/019-store-true-or-false-results.md)
+- [Chapter 020 - Represent a Single Character](chapters/020-represent-a-single-character.md)
+- [Chapter 021 - Store and Work with Text Values](chapters/021-store-and-work-with-text-values.md)
+- [Chapter 022 - Let the Compiler Deduce a Local Type](chapters/022-let-the-compiler-deduce-a-local-type.md)
+- [Chapter 023 - Match Program Types to Real Data](chapters/023-match-program-types-to-real-data.md)
 
 ## Study approach
 
-Read each chapter in order, type the examples into your own `.cpp` file, compile them, and then compare your work with the solved exercises and challenge.
+Read in order, type examples into a C++ source file, compile and run them, and attempt each exercise before reading its solution.
