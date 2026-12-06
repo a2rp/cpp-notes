@@ -10,8 +10,7 @@ Apply this idea to **convert values between types**. Trace the values in each ex
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     char shelf = 'B';
@@ -20,13 +19,11 @@ int main() {
 }
 ```
 
-Expected result: 
-B true
+Expected result: B true
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -37,8 +34,7 @@ int main() {
 }
 ```
 
-Expected result: 
-Asha 3 4.5
+Expected result: Asha 3 4.5
 
 ## Good habits
 
@@ -49,9 +45,7 @@ Asha 3 4.5
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-A type describes what a value means and which operations are valid
-.
+1. **What is the key idea?** The example applies convert values between types to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -67,8 +61,7 @@ convert values between types
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     char shelf = 'B';
@@ -77,9 +70,9 @@ int main() {
 }
 ```
 
-Expected result: 
-B true
+Expected result: B true
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 029 - Understand the Order of Operations](029-understand-the-order-of-operations.md) | [All chapters](../README.md) | Next: [Chapter 031 - Build and Inspect Text with std::string](031-build-and-inspect-text-with-std-string.md) |
 | --- | --- | --- |
+
