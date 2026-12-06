@@ -91,6 +91,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 ### Arrays and grouped data
 
 - [Chapter 061 - Keep Same-Type Values in an Array](chapters/061-keep-same-type-values-in-an-array.md)
+- [Chapter 062 - Process Array Items with a Loop](chapters/062-process-array-items-with-a-loop.md)
 
 ## Study approach
 
