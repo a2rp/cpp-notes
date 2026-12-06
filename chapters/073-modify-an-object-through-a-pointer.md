@@ -10,8 +10,7 @@ Apply this idea to **modify an object through a pointer**. Trace the values in e
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int score = 90;
@@ -21,13 +20,11 @@ int main() {
 }
 ```
 
-Expected result: 
-95
+Expected result: 95
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int temperature = 20;
@@ -37,8 +34,7 @@ int main() {
 }
 ```
 
-Expected result: 
-22
+Expected result: 22
 
 ## Good habits
 
@@ -49,9 +45,7 @@ Expected result:
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-A reference is an alias to an existing object; a pointer stores an address and can be null
-.
+1. **What is the key idea?** The example applies modify an object through a pointer to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -67,8 +61,7 @@ modify an object through a pointer
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int score = 90;
@@ -78,9 +71,9 @@ int main() {
 }
 ```
 
-Expected result: 
-95
+Expected result: 95
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 072 - Read an Object Through a Pointer](072-read-an-object-through-a-pointer.md) | [All chapters](../README.md) | Next: [Chapter 074 - Understand the Lifetime of Dynamic Objects](074-understand-the-lifetime-of-dynamic-objects.md) |
 | --- | --- | --- |
+
