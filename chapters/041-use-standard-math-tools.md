@@ -10,8 +10,7 @@ Apply this idea to **use standard math tools**. Trace the values in each express
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <cmath>
 int main() {
@@ -19,13 +18,11 @@ int main() {
 }
 ```
 
-Expected result: 
-5 7
+Expected result: 5 7
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <cmath>
 int main() {
@@ -33,8 +30,7 @@ int main() {
 }
 ```
 
-Expected result: 
-9 32
+Expected result: 9 32
 
 ## Good habits
 
@@ -45,9 +41,7 @@ Expected result:
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-The <cmath> header provides common math functions such as sqrt, round, abs, and pow
-.
+1. **What is the key idea?** The example applies use standard math tools to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -63,8 +57,7 @@ use standard math tools
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <cmath>
 int main() {
@@ -72,9 +65,9 @@ int main() {
 }
 ```
 
-Expected result: 
-5 7
+Expected result: 5 7
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 040 - Convert Between Text and Numbers](040-convert-between-text-and-numbers.md) | [All chapters](../README.md) | Next: [Chapter 042 - Represent Conditions as Boolean Values](042-represent-conditions-as-boolean-values.md) |
 | --- | --- | --- |
+
