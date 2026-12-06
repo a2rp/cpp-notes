@@ -128,3 +128,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 085 - Compose Functions into a Practical Workflow](chapters/085-compose-functions-into-a-practical-workflow.md)
 - [Chapter 086 - Reuse a Function Name for Different Inputs](chapters/086-reuse-a-function-name-for-different-inputs.md)
 - [Chapter 087 - Understand Local and Global Scope](chapters/087-understand-local-and-global-scope.md)
+- [Chapter 088 - Solve a Problem by Calling the Function Again](chapters/088-solve-a-problem-by-calling-the-function-again.md)
