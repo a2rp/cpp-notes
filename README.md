@@ -187,3 +187,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 ### Project structure and build tools
 
 - [Chapter 135 - Split Programs into Headers and Source Files](chapters/135-split-programs-into-headers-and-source-files.md)
+- [Chapter 136 - Copy and Move Objects Safely](chapters/136-copy-and-move-objects-safely.md)
