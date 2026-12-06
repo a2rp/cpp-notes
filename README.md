@@ -160,3 +160,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 111 - Recognize Compile-Time and Runtime Errors](chapters/111-recognize-compile-time-and-runtime-errors.md)
 - [Chapter 112 - Trace a Bug with a Debugging Routine](chapters/112-trace-a-bug-with-a-debugging-routine.md)
 - [Chapter 113 - Handle Exceptional Conditions with Exceptions](chapters/113-handle-exceptional-conditions-with-exceptions.md)
+- [Chapter 114 - Reject Invalid Input Before Use](chapters/114-reject-invalid-input-before-use.md)
