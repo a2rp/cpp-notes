@@ -179,3 +179,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 128 - Track Membership with an unordered_set](chapters/128-track-membership-with-an-unordered-set.md)
 - [Chapter 129 - Move Through a Container with Iterators](chapters/129-move-through-a-container-with-iterators.md)
 - [Chapter 130 - Solve Common Tasks with Standard Algorithms](chapters/130-solve-common-tasks-with-standard-algorithms.md)
+- [Chapter 131 - Keep Names Organized with Namespaces](chapters/131-keep-names-organized-with-namespaces.md)
