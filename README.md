@@ -44,6 +44,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 027 - Compare Values and Read the Result](chapters/027-compare-values-and-read-the-result.md)
 - [Chapter 028 - Combine Conditions with Logical Operators](chapters/028-combine-conditions-with-logical-operators.md)
 - [Chapter 029 - Understand the Order of Operations](chapters/029-understand-the-order-of-operations.md)
+- [Chapter 030 - Convert Values Between Types](chapters/030-convert-values-between-types.md)
 
 ## Study approach
 
