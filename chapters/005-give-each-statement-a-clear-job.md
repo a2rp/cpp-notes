@@ -1,6 +1,6 @@
 # Chapter 005 - Give Each Statement a Clear Job
 
-| Previous: [Chapter 004 - Read the Shape of a C++ Program](004-read-the-shape-of-a-cpp-program.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 004 - Read the Shape of a C++ Program](004-read-the-shape-of-a-cpp-program.md) | [All chapters](../README.md) | Next: [Chapter 006 - Send Useful Messages to the Console](006-send-useful-messages-to-the-console.md) |
 | --- | --- | --- |
 
 ## Statements are complete instructions
@@ -81,5 +81,5 @@ int main() {
 
 The result is `Perimeter: 16`. Each statement has one clear job, which makes the calculation easy to review.
 
-| Previous: [Chapter 004 - Read the Shape of a C++ Program](004-read-the-shape-of-a-cpp-program.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 004 - Read the Shape of a C++ Program](004-read-the-shape-of-a-cpp-program.md) | [All chapters](../README.md) | Next: [Chapter 006 - Send Useful Messages to the Console](006-send-useful-messages-to-the-console.md) |
 | --- | --- | --- |
