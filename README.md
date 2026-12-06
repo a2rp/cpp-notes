@@ -88,6 +88,10 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 059 - Automate a Repeated Calculation](chapters/059-automate-a-repeated-calculation.md)
 - [Chapter 060 - Stop a Loop When the Goal Is Reached](chapters/060-stop-a-loop-when-the-goal-is-reached.md)
 
+### Arrays and grouped data
+
+- [Chapter 061 - Keep Same-Type Values in an Array](chapters/061-keep-same-type-values-in-an-array.md)
+
 ## Study approach
 
 Read in order, type examples into a C++ source file, compile and run them, and attempt each exercise before reading its solution.
