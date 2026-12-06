@@ -1,6 +1,6 @@
 # Chapter 002 - Understand What C++ Can Do
 
-| Previous: [Chapter 001 - Map Your First Steps into C++](001-map-your-first-steps-into-cpp.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 001 - Map Your First Steps into C++](001-map-your-first-steps-into-cpp.md) | [All chapters](../README.md) | Next: [Chapter 003 - Set Up and Run a C++ Program](003-set-up-and-run-a-cpp-program.md) |
 | --- | --- | --- |
 
 ## What C++ is
@@ -75,5 +75,5 @@ int main() {
 
 The result is `2 hours = 120 minutes = 7200 seconds`. Change `hours` to `1` and verify that both derived values change.
 
-| Previous: [Chapter 001 - Map Your First Steps into C++](001-map-your-first-steps-into-cpp.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 001 - Map Your First Steps into C++](001-map-your-first-steps-into-cpp.md) | [All chapters](../README.md) | Next: [Chapter 003 - Set Up and Run a C++ Program](003-set-up-and-run-a-cpp-program.md) |
 | --- | --- | --- |
