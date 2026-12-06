@@ -142,3 +142,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 096 - Refer to the Current Object](chapters/096-refer-to-the-current-object.md)
 - [Chapter 097 - Control Public and Private Access](chapters/097-control-public-and-private-access.md)
 - [Chapter 098 - Protect State Behind a Safe Interface](chapters/098-protect-state-behind-a-safe-interface.md)
+- [Chapter 099 - Grant a Function Specific Access](chapters/099-grant-a-function-specific-access.md)
