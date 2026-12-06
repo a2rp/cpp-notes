@@ -149,3 +149,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 103 - Choose Inheritance Visibility](chapters/103-choose-inheritance-visibility.md)
 - [Chapter 104 - Use One Interface for Different Behaviors](chapters/104-use-one-interface-for-different-behaviors.md)
 - [Chapter 105 - Dispatch Overrides at Runtime](chapters/105-dispatch-overrides-at-runtime.md)
+- [Chapter 106 - Define a Contract with Abstract Classes](chapters/106-define-a-contract-with-abstract-classes.md)
