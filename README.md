@@ -39,6 +39,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 ### Operators and conversion
 
 - [Chapter 024 - Combine Values with C++ Operators](chapters/024-combine-values-with-c-operators.md)
+- [Chapter 025 - Calculate with Arithmetic Operators](chapters/025-calculate-with-arithmetic-operators.md)
 
 ## Study approach
 
