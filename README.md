@@ -104,6 +104,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 069 - Give a Variable Another Name with a Reference](chapters/069-give-a-variable-another-name-with-a-reference.md)
 - [Chapter 070 - Understand References and Object Identity](chapters/070-understand-references-and-object-identity.md)
 - [Chapter 071 - Store an Address in a Pointer](chapters/071-store-an-address-in-a-pointer.md)
+- [Chapter 072 - Read an Object Through a Pointer](chapters/072-read-an-object-through-a-pointer.md)
 
 ## Study approach
 
