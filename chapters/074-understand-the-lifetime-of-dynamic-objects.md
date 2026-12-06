@@ -10,8 +10,7 @@ Apply this idea to **understand the lifetime of dynamic objects**. Trace the val
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <memory>
 int main() {
@@ -20,13 +19,11 @@ int main() {
 }
 ```
 
-Expected result: 
-90
+Expected result: 90
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <memory>
 int main() {
@@ -36,8 +33,7 @@ int main() {
 }
 ```
 
-Expected result: 
-7
+Expected result: 7
 
 ## Good habits
 
@@ -48,9 +44,7 @@ Expected result:
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Dynamic allocation creates objects whose lifetime is controlled at runtime
-.
+1. **What is the key idea?** The example applies understand the lifetime of dynamic objects to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -66,8 +60,7 @@ understand the lifetime of dynamic objects
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <memory>
 int main() {
@@ -76,9 +69,9 @@ int main() {
 }
 ```
 
-Expected result: 
-90
+Expected result: 90
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 073 - Modify an Object Through a Pointer](073-modify-an-object-through-a-pointer.md) | [All chapters](../README.md) | Next: [Chapter 075 - Allocate an Object with new Carefully](075-allocate-an-object-with-new-carefully.md) |
 | --- | --- | --- |
+
