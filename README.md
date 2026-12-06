@@ -99,6 +99,10 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 067 - Group Related Fields in a Structure](chapters/067-group-related-fields-in-a-structure.md)
 - [Chapter 068 - Represent Named Choices with an Enumeration](chapters/068-represent-named-choices-with-an-enumeration.md)
 
+### References, pointers, and memory
+
+- [Chapter 069 - Give a Variable Another Name with a Reference](chapters/069-give-a-variable-another-name-with-a-reference.md)
+
 ## Study approach
 
 Read in order, type examples into a C++ source file, compile and run them, and attempt each exercise before reading its solution.
