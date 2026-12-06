@@ -137,3 +137,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 091 - Define a Class and Create Objects](chapters/091-define-a-class-and-create-objects.md)
 - [Chapter 092 - Give a Class Useful Methods](chapters/092-give-a-class-useful-methods.md)
 - [Chapter 093 - Initialize Objects at Construction](chapters/093-initialize-objects-at-construction.md)
+- [Chapter 094 - Offer Multiple Ways to Construct an Object](chapters/094-offer-multiple-ways-to-construct-an-object.md)
