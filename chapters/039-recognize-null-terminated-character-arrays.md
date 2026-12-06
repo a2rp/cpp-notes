@@ -10,8 +10,7 @@ Apply this idea to **recognize null-terminated character arrays**. Trace the val
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -21,13 +20,11 @@ int main() {
 }
 ```
 
-Expected result: 
-C++ Notes 9
+Expected result: C++ Notes 9
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -36,8 +33,7 @@ int main() {
 }
 ```
 
-Expected result: 
-c e
+Expected result: c e
 
 ## Good habits
 
@@ -48,9 +44,7 @@ c e
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Use std::string for everyday text
-.
+1. **What is the key idea?** The example applies recognize null-terminated character arrays to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -66,8 +60,7 @@ recognize null-terminated character arrays
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -77,9 +70,9 @@ int main() {
 }
 ```
 
-Expected result: 
-C++ Notes 9
+Expected result: C++ Notes 9
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 038 - Use the Standard Namespace Explicitly](038-use-the-standard-namespace-explicitly.md) | [All chapters](../README.md) | Next: [Chapter 040 - Convert Between Text and Numbers](040-convert-between-text-and-numbers.md) |
 | --- | --- | --- |
+
