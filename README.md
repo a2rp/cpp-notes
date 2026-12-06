@@ -56,6 +56,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 036 - Write Special Characters with Escapes](chapters/036-write-special-characters-with-escapes.md)
 - [Chapter 037 - Read a Full Line of Text](chapters/037-read-a-full-line-of-text.md)
 - [Chapter 038 - Use the Standard Namespace Explicitly](chapters/038-use-the-standard-namespace-explicitly.md)
+- [Chapter 039 - Recognize Null-Terminated Character Arrays](chapters/039-recognize-null-terminated-character-arrays.md)
 
 ## Study approach
 
