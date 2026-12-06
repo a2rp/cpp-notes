@@ -10,8 +10,7 @@ Apply this idea to **choose among fixed menu options**. Trace the values in each
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int choice = 2;
@@ -23,13 +22,11 @@ int main() {
 }
 ```
 
-Expected result: 
-Settings
+Expected result: Settings
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int score = 84;
@@ -39,8 +36,7 @@ int main() {
 }
 ```
 
-Expected result: 
-Excellent
+Expected result: Excellent
 
 ## Good habits
 
@@ -51,9 +47,7 @@ Excellent
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Use if and else to choose a path
-.
+1. **What is the key idea?** The example applies choose among fixed menu options to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -69,8 +63,7 @@ choose among fixed menu options
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int choice = 2;
@@ -82,9 +75,9 @@ int main() {
 }
 ```
 
-Expected result: 
-Settings
+Expected result: Settings
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 051 - Turn a Practical Rule into a Decision](051-turn-a-practical-rule-into-a-decision.md) | [All chapters](../README.md) | Next: [Chapter 053 - Repeat Work While a Condition Holds](053-repeat-work-while-a-condition-holds.md) |
 | --- | --- | --- |
+
