@@ -10,8 +10,7 @@ Apply this idea to **repeat a practical task until it ends**. Trace the values i
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int count = 3;
@@ -20,13 +19,11 @@ int main() {
 }
 ```
 
-Expected result: 
-3 2 1 Go!
+Expected result: 3 2 1 Go!
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     for (int day = 1; day <= 3; ++day) std::cout << day << " ";
@@ -34,8 +31,7 @@ int main() {
 }
 ```
 
-Expected result: 
-1 2 3
+Expected result: 1 2 3
 
 ## Good habits
 
@@ -46,9 +42,7 @@ Expected result:
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Every loop needs a starting state, a condition that eventually becomes false, and progress on each pass
-.
+1. **What is the key idea?** The example applies repeat a practical task until it ends to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -64,8 +58,7 @@ repeat a practical task until it ends
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int count = 3;
@@ -74,9 +67,9 @@ int main() {
 }
 ```
 
-Expected result: 
-3 2 1 Go!
+Expected result: 3 2 1 Go!
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 054 - Run a Loop at Least Once](054-run-a-loop-at-least-once.md) | [All chapters](../README.md) | Next: [Chapter 056 - Count Repetitions with a for Loop](056-count-repetitions-with-a-for-loop.md) |
 | --- | --- | --- |
+
