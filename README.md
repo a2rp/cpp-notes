@@ -46,6 +46,10 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 029 - Understand the Order of Operations](chapters/029-understand-the-order-of-operations.md)
 - [Chapter 030 - Convert Values Between Types](chapters/030-convert-values-between-types.md)
 
+### Text handling
+
+- [Chapter 031 - Build and Inspect Text with std::string](chapters/031-build-and-inspect-text-with-std-string.md)
+
 ## Study approach
 
 Read in order, type examples into a C++ source file, compile and run them, and attempt each exercise before reading its solution.
