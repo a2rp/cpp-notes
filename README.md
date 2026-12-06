@@ -95,6 +95,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 063 - Initialize an Array with Fewer Values](chapters/063-initialize-an-array-with-fewer-values.md)
 - [Chapter 064 - Find the Number of Array Elements](chapters/064-find-the-number-of-array-elements.md)
 - [Chapter 065 - Use an Array for a Small Collection](chapters/065-use-an-array-for-a-small-collection.md)
+- [Chapter 066 - Organize Values in a Two-Dimensional Array](chapters/066-organize-values-in-a-two-dimensional-array.md)
 
 ## Study approach
 
