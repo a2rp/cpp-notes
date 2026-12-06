@@ -10,8 +10,7 @@ Apply this idea to **represent named choices with an enumeration**. Trace the va
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 enum class Signal { red, yellow, green };
 int main() {
@@ -20,13 +19,11 @@ int main() {
 }
 ```
 
-Expected result: 
-1
+Expected result: 1
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 struct Book { std::string title; int pages; };
@@ -36,8 +33,7 @@ int main() {
 }
 ```
 
-Expected result: 
-Field Notes 80
+Expected result: Field Notes 80
 
 ## Good habits
 
@@ -48,9 +44,7 @@ Field Notes 80
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-A struct groups fields that describe one record
-.
+1. **What is the key idea?** The example applies represent named choices with an enumeration to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -66,8 +60,7 @@ represent named choices with an enumeration
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 enum class Signal { red, yellow, green };
 int main() {
@@ -76,9 +69,9 @@ int main() {
 }
 ```
 
-Expected result: 
-1
+Expected result: 1
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 067 - Group Related Fields in a Structure](067-group-related-fields-in-a-structure.md) | [All chapters](../README.md) | Next: [Chapter 069 - Give a Variable Another Name with a Reference](069-give-a-variable-another-name-with-a-reference.md) |
 | --- | --- | --- |
+
