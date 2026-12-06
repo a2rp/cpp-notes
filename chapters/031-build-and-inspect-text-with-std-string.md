@@ -10,8 +10,7 @@ Apply this idea to **build and inspect text with std::string**. Trace the values
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -21,13 +20,11 @@ int main() {
 }
 ```
 
-Expected result: 
-C++ Notes 9
+Expected result: C++ Notes 9
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -36,8 +33,7 @@ int main() {
 }
 ```
 
-Expected result: 
-c e
+Expected result: c e
 
 ## Good habits
 
@@ -48,9 +44,7 @@ c e
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Use std::string for everyday text
-.
+1. **What is the key idea?** The example applies build and inspect text with std::string to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -66,8 +60,7 @@ build and inspect text with std::string
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -77,9 +70,9 @@ int main() {
 }
 ```
 
-Expected result: 
-C++ Notes 9
+Expected result: C++ Notes 9
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 030 - Convert Values Between Types](030-convert-values-between-types.md) | [All chapters](../README.md) | Next: [Chapter 032 - Join Text into Useful Messages](032-join-text-into-useful-messages.md) |
 | --- | --- | --- |
+
