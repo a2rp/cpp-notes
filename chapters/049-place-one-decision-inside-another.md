@@ -10,8 +10,7 @@ Apply this idea to **place one decision inside another**. Trace the values in ea
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int score = 84;
@@ -21,13 +20,11 @@ int main() {
 }
 ```
 
-Expected result: 
-Excellent
+Expected result: Excellent
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int choice = 2;
@@ -39,8 +36,7 @@ int main() {
 }
 ```
 
-Expected result: 
-Settings
+Expected result: Settings
 
 ## Good habits
 
@@ -51,9 +47,7 @@ Settings
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Use if and else to choose a path
-.
+1. **What is the key idea?** The example applies place one decision inside another to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -69,8 +63,7 @@ place one decision inside another
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int score = 84;
@@ -80,9 +73,9 @@ int main() {
 }
 ```
 
-Expected result: 
-Excellent
+Expected result: Excellent
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 048 - Use the Conditional Operator Carefully](048-use-the-conditional-operator-carefully.md) | [All chapters](../README.md) | Next: [Chapter 050 - Combine Decisions with Logical Tests](050-combine-decisions-with-logical-tests.md) |
 | --- | --- | --- |
+
