@@ -10,8 +10,7 @@ Apply this idea to **match program types to real data**. Trace the values in eac
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -22,13 +21,11 @@ int main() {
 }
 ```
 
-Expected result: 
-Asha 3 4.5
+Expected result: Asha 3 4.5
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     char shelf = 'B';
@@ -37,8 +34,7 @@ int main() {
 }
 ```
 
-Expected result: 
-B true
+Expected result: B true
 
 ## Good habits
 
@@ -49,9 +45,7 @@ B true
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-A type describes what a value means and which operations are valid
-.
+1. **What is the key idea?** The example applies match program types to real data to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -67,8 +61,7 @@ match program types to real data
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 #include <string>
 int main() {
@@ -79,9 +72,9 @@ int main() {
 }
 ```
 
-Expected result: 
-Asha 3 4.5
+Expected result: Asha 3 4.5
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 022 - Let the Compiler Deduce a Local Type](022-let-the-compiler-deduce-a-local-type.md) | [All chapters](../README.md) | Next: [Chapter 024 - Combine Values with C++ Operators](024-combine-values-with-c-operators.md) |
 | --- | --- | --- |
+
