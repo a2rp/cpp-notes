@@ -10,8 +10,7 @@ Apply this idea to **handle the alternative with else**. Trace the values in eac
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int choice = 2;
@@ -23,13 +22,11 @@ int main() {
 }
 ```
 
-Expected result: 
-Settings
+Expected result: Settings
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int score = 84;
@@ -39,8 +36,7 @@ int main() {
 }
 ```
 
-Expected result: 
-Excellent
+Expected result: Excellent
 
 ## Good habits
 
@@ -51,9 +47,7 @@ Excellent
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Use if and else to choose a path
-.
+1. **What is the key idea?** The example applies handle the alternative with else to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -69,8 +63,7 @@ handle the alternative with else
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int choice = 2;
@@ -82,9 +75,9 @@ int main() {
 }
 ```
 
-Expected result: 
-Settings
+Expected result: Settings
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 045 - Choose an Action with a Condition](045-choose-an-action-with-a-condition.md) | [All chapters](../README.md) | Next: [Chapter 047 - Check Several Cases in Order](047-check-several-cases-in-order.md) |
 | --- | --- | --- |
+
