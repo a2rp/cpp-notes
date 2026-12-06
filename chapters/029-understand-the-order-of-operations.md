@@ -10,8 +10,7 @@ Apply this idea to **understand the order of operations**. Trace the values in e
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int score = 10;
@@ -21,21 +20,18 @@ int main() {
 }
 ```
 
-Expected result: 
-15 true
+Expected result: 15 true
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     std::cout << 2 + 3 * 4 << " " << (2 + 3) * 4 << std::endl;
 }
 ```
 
-Expected result: 
-14 20
+Expected result: 14 20
 
 ## Good habits
 
@@ -46,9 +42,7 @@ Expected result:
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Operators calculate, assign, compare, and combine values
-.
+1. **What is the key idea?** The example applies understand the order of operations to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -64,8 +58,7 @@ understand the order of operations
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int score = 10;
@@ -75,9 +68,9 @@ int main() {
 }
 ```
 
-Expected result: 
-15 true
+Expected result: 15 true
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 028 - Combine Conditions with Logical Operators](028-combine-conditions-with-logical-operators.md) | [All chapters](../README.md) | Next: [Chapter 030 - Convert Values Between Types](030-convert-values-between-types.md) |
 | --- | --- | --- |
+
