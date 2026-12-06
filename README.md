@@ -152,3 +152,7 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 106 - Define a Contract with Abstract Classes](chapters/106-define-a-contract-with-abstract-classes.md)
 - [Chapter 107 - Give a User Type Natural Operators](chapters/107-give-a-user-type-natural-operators.md)
 - [Chapter 108 - Write Type-Independent Functions and Classes](chapters/108-write-type-independent-functions-and-classes.md)
+
+### Files, dates, and reliable programs
+
+- [Chapter 109 - Persist Data in Files](chapters/109-persist-data-in-files.md)
