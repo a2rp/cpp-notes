@@ -170,3 +170,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 119 - Choose a Container for the Job](chapters/119-choose-a-container-for-the-job.md)
 - [Chapter 120 - Store a Growable Sequence with vector](chapters/120-store-a-growable-sequence-with-vector.md)
 - [Chapter 121 - Use list When Iterator Insertion Matters](chapters/121-use-list-when-iterator-insertion-matters.md)
+- [Chapter 122 - Manage Recent Actions with a Stack](chapters/122-manage-recent-actions-with-a-stack.md)
