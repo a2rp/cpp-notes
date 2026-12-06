@@ -174,3 +174,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 123 - Process Items in First-in-First-out Order](chapters/123-process-items-in-first-in-first-out-order.md)
 - [Chapter 124 - Use a deque at Both Ends](chapters/124-use-a-deque-at-both-ends.md)
 - [Chapter 125 - Keep Unique Values in a Sorted Set](chapters/125-keep-unique-values-in-a-sorted-set.md)
+- [Chapter 126 - Map Labels to Values](chapters/126-map-labels-to-values.md)
