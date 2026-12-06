@@ -10,8 +10,7 @@ Apply this idea to **keep same-type values in an array**. Trace the values in ea
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int values[] = {3, 5, 7};
@@ -21,13 +20,11 @@ int main() {
 }
 ```
 
-Expected result: 
-15
+Expected result: 15
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int grid[2][2] = {{1, 2}, {3, 4}};
@@ -35,8 +32,7 @@ int main() {
 }
 ```
 
-Expected result: 
-3
+Expected result: 3
 
 ## Good habits
 
@@ -47,9 +43,7 @@ Expected result:
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-An array stores a fixed collection of same-type elements
-.
+1. **What is the key idea?** The example applies keep same-type values in an array to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -65,8 +59,7 @@ keep same-type values in an array
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int values[] = {3, 5, 7};
@@ -76,9 +69,9 @@ int main() {
 }
 ```
 
-Expected result: 
-15
+Expected result: 15
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 060 - Stop a Loop When the Goal Is Reached](060-stop-a-loop-when-the-goal-is-reached.md) | [All chapters](../README.md) | Next: [Chapter 062 - Process Array Items with a Loop](062-process-array-items-with-a-loop.md) |
 | --- | --- | --- |
+
