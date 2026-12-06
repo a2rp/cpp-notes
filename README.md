@@ -55,6 +55,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 035 - Read a Character by Its Position](chapters/035-read-a-character-by-its-position.md)
 - [Chapter 036 - Write Special Characters with Escapes](chapters/036-write-special-characters-with-escapes.md)
 - [Chapter 037 - Read a Full Line of Text](chapters/037-read-a-full-line-of-text.md)
+- [Chapter 038 - Use the Standard Namespace Explicitly](chapters/038-use-the-standard-namespace-explicitly.md)
 
 ## Study approach
 
