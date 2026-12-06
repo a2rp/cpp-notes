@@ -10,21 +10,18 @@ Apply this idea to **combine conditions with logical operators**. Trace the valu
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     std::cout << 2 + 3 * 4 << " " << (2 + 3) * 4 << std::endl;
 }
 ```
 
-Expected result: 
-14 20
+Expected result: 14 20
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int score = 10;
@@ -34,8 +31,7 @@ int main() {
 }
 ```
 
-Expected result: 
-15 true
+Expected result: 15 true
 
 ## Good habits
 
@@ -46,9 +42,7 @@ Expected result:
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-Operators calculate, assign, compare, and combine values
-.
+1. **What is the key idea?** The example applies combine conditions with logical operators to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -64,17 +58,16 @@ combine conditions with logical operators
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     std::cout << 2 + 3 * 4 << " " << (2 + 3) * 4 << std::endl;
 }
 ```
 
-Expected result: 
-14 20
+Expected result: 14 20
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 027 - Compare Values and Read the Result](027-compare-values-and-read-the-result.md) | [All chapters](../README.md) | Next: [Chapter 029 - Understand the Order of Operations](029-understand-the-order-of-operations.md) |
 | --- | --- | --- |
+
