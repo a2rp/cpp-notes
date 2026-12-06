@@ -162,3 +162,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 113 - Handle Exceptional Conditions with Exceptions](chapters/113-handle-exceptional-conditions-with-exceptions.md)
 - [Chapter 114 - Reject Invalid Input Before Use](chapters/114-reject-invalid-input-before-use.md)
 - [Chapter 115 - Plan a Program Before Coding](chapters/115-plan-a-program-before-coding.md)
+- [Chapter 116 - Turn Requirements into Clear Logic](chapters/116-turn-requirements-into-clear-logic.md)
