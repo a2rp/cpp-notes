@@ -6,7 +6,7 @@
 
 **Core idea:** C++ is a compiled, general-purpose programming language used to build everything from command-line tools and games to large applications. A C++ program starts at `main`, and a compiler translates its source code into a program the computer can run.
 
-| [All chapters](../README.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [All chapters](../README.md) | [All chapters](../README.md) | [Next: Set Up a C++ Compiler](002-set-up-a-cpp-compiler.md) |
 | --- | :---: | --- |
 
 ## What C++ is
