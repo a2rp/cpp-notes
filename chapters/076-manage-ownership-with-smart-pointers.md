@@ -1,6 +1,6 @@
-﻿# Chapter 076 - Manage Ownership with Smart Pointers
+# Chapter 076 - Manage Ownership with Smart Pointers
 
-| Previous: [Chapter 075 - Allocate an Object with new Carefully](075-allocate-an-object-with-new-carefully.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 075 - Allocate an Object with new Carefully](075-allocate-an-object-with-new-carefully.md) | [All chapters](../README.md) | Next: [Chapter 077 - Break a Program into Reusable Functions](077-break-a-program-into-reusable-functions.md) |
 | --- | --- | --- |
 
 ## Core idea
@@ -69,7 +69,7 @@ int main() {
 Expected result: 90
 . Change an input or initializer and verify the new result.
 
-| Previous: [Chapter 075 - Allocate an Object with new Carefully](075-allocate-an-object-with-new-carefully.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 075 - Allocate an Object with new Carefully](075-allocate-an-object-with-new-carefully.md) | [All chapters](../README.md) | Next: [Chapter 077 - Break a Program into Reusable Functions](077-break-a-program-into-reusable-functions.md) |
 | --- | --- | --- |
 
 
