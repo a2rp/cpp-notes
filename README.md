@@ -145,3 +145,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 099 - Grant a Function Specific Access](chapters/099-grant-a-function-specific-access.md)
 - [Chapter 100 - Reuse and Extend a Base Class](chapters/100-reuse-and-extend-a-base-class.md)
 - [Chapter 101 - Build an Inheritance Chain](chapters/101-build-an-inheritance-chain.md)
+- [Chapter 102 - Combine More Than One Base Interface](chapters/102-combine-more-than-one-base-interface.md)
