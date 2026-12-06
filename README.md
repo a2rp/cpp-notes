@@ -69,6 +69,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 ### Decisions
 
 - [Chapter 045 - Choose an Action with a Condition](chapters/045-choose-an-action-with-a-condition.md)
+- [Chapter 046 - Handle the Alternative with else](chapters/046-handle-the-alternative-with-else.md)
 
 ## Study approach
 
