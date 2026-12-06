@@ -1,6 +1,6 @@
 # Chapter 118 - Build a Small C++ Project from Parts
 
-| Previous: [Chapter 117 - Test Cases That Reveal Mistakes](117-test-cases-that-reveal-mistakes.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 117 - Test Cases That Reveal Mistakes](117-test-cases-that-reveal-mistakes.md) | [All chapters](../README.md) | Next: [Chapter 119 - Choose a Container for the Job](119-choose-a-container-for-the-job.md) |
 | --- | --- | --- |
 
 ## Core idea
@@ -59,5 +59,5 @@ int main() { Task tasks[] = {{"Read", true}, {"Practice", false}, {"Review", tru
 
 Expected result: 2 done, 1 remaining
 
-| Previous: [Chapter 117 - Test Cases That Reveal Mistakes](117-test-cases-that-reveal-mistakes.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
+| Previous: [Chapter 117 - Test Cases That Reveal Mistakes](117-test-cases-that-reveal-mistakes.md) | [All chapters](../README.md) | Next: [Chapter 119 - Choose a Container for the Job](119-choose-a-container-for-the-job.md) |
 | --- | --- | --- |

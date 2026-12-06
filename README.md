@@ -165,3 +165,6 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 116 - Turn Requirements into Clear Logic](chapters/116-turn-requirements-into-clear-logic.md)
 - [Chapter 117 - Test Cases That Reveal Mistakes](chapters/117-test-cases-that-reveal-mistakes.md)
 - [Chapter 118 - Build a Small C++ Project from Parts](chapters/118-build-a-small-cpp-project-from-parts.md)
+
+### Containers and standard library
+- [Chapter 119 - Choose a Container for the Job](chapters/119-choose-a-container-for-the-job.md)
