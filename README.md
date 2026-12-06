@@ -92,6 +92,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 
 - [Chapter 061 - Keep Same-Type Values in an Array](chapters/061-keep-same-type-values-in-an-array.md)
 - [Chapter 062 - Process Array Items with a Loop](chapters/062-process-array-items-with-a-loop.md)
+- [Chapter 063 - Initialize an Array with Fewer Values](chapters/063-initialize-an-array-with-fewer-values.md)
 
 ## Study approach
 
