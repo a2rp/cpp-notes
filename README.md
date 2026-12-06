@@ -121,3 +121,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 078 - Pass Information into a Function](chapters/078-pass-information-into-a-function.md)
 - [Chapter 079 - Give Parameters Useful Defaults](chapters/079-give-parameters-useful-defaults.md)
 - [Chapter 080 - Coordinate Multiple Function Inputs](chapters/080-coordinate-multiple-function-inputs.md)
+- [Chapter 081 - Return a Result to the Caller](chapters/081-return-a-result-to-the-caller.md)
