@@ -148,3 +148,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 102 - Combine More Than One Base Interface](chapters/102-combine-more-than-one-base-interface.md)
 - [Chapter 103 - Choose Inheritance Visibility](chapters/103-choose-inheritance-visibility.md)
 - [Chapter 104 - Use One Interface for Different Behaviors](chapters/104-use-one-interface-for-different-behaviors.md)
+- [Chapter 105 - Dispatch Overrides at Runtime](chapters/105-dispatch-overrides-at-runtime.md)
