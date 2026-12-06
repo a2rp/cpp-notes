@@ -150,3 +150,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 104 - Use One Interface for Different Behaviors](chapters/104-use-one-interface-for-different-behaviors.md)
 - [Chapter 105 - Dispatch Overrides at Runtime](chapters/105-dispatch-overrides-at-runtime.md)
 - [Chapter 106 - Define a Contract with Abstract Classes](chapters/106-define-a-contract-with-abstract-classes.md)
+- [Chapter 107 - Give a User Type Natural Operators](chapters/107-give-a-user-type-natural-operators.md)
