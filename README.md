@@ -36,6 +36,10 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 022 - Let the Compiler Deduce a Local Type](chapters/022-let-the-compiler-deduce-a-local-type.md)
 - [Chapter 023 - Match Program Types to Real Data](chapters/023-match-program-types-to-real-data.md)
 
+### Operators and conversion
+
+- [Chapter 024 - Combine Values with C++ Operators](chapters/024-combine-values-with-c-operators.md)
+
 ## Study approach
 
 Read in order, type examples into a C++ source file, compile and run them, and attempt each exercise before reading its solution.
