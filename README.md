@@ -52,6 +52,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 032 - Join Text into Useful Messages](chapters/032-join-text-into-useful-messages.md)
 - [Chapter 033 - Mix Text and Numeric Values Safely](chapters/033-mix-text-and-numeric-values-safely.md)
 - [Chapter 034 - Measure the Length of a String](chapters/034-measure-the-length-of-a-string.md)
+- [Chapter 035 - Read a Character by Its Position](chapters/035-read-a-character-by-its-position.md)
 
 ## Study approach
 
