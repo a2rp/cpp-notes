@@ -94,6 +94,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 062 - Process Array Items with a Loop](chapters/062-process-array-items-with-a-loop.md)
 - [Chapter 063 - Initialize an Array with Fewer Values](chapters/063-initialize-an-array-with-fewer-values.md)
 - [Chapter 064 - Find the Number of Array Elements](chapters/064-find-the-number-of-array-elements.md)
+- [Chapter 065 - Use an Array for a Small Collection](chapters/065-use-an-array-for-a-small-collection.md)
 
 ## Study approach
 
