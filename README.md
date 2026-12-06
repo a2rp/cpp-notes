@@ -107,6 +107,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 072 - Read an Object Through a Pointer](chapters/072-read-an-object-through-a-pointer.md)
 - [Chapter 073 - Modify an Object Through a Pointer](chapters/073-modify-an-object-through-a-pointer.md)
 - [Chapter 074 - Understand the Lifetime of Dynamic Objects](chapters/074-understand-the-lifetime-of-dynamic-objects.md)
+- [Chapter 075 - Allocate an Object with new Carefully](chapters/075-allocate-an-object-with-new-carefully.md)
 
 ## Study approach
 
