@@ -173,3 +173,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 122 - Manage Recent Actions with a Stack](chapters/122-manage-recent-actions-with-a-stack.md)
 - [Chapter 123 - Process Items in First-in-First-out Order](chapters/123-process-items-in-first-in-first-out-order.md)
 - [Chapter 124 - Use a deque at Both Ends](chapters/124-use-a-deque-at-both-ends.md)
+- [Chapter 125 - Keep Unique Values in a Sorted Set](chapters/125-keep-unique-values-in-a-sorted-set.md)
