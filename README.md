@@ -172,3 +172,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 121 - Use list When Iterator Insertion Matters](chapters/121-use-list-when-iterator-insertion-matters.md)
 - [Chapter 122 - Manage Recent Actions with a Stack](chapters/122-manage-recent-actions-with-a-stack.md)
 - [Chapter 123 - Process Items in First-in-First-out Order](chapters/123-process-items-in-first-in-first-out-order.md)
+- [Chapter 124 - Use a deque at Both Ends](chapters/124-use-a-deque-at-both-ends.md)
