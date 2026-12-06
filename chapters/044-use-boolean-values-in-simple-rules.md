@@ -10,8 +10,7 @@ Apply this idea to **use boolean values in simple rules**. Trace the values in e
 
 ## Example 1
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int price = 45;
@@ -19,13 +18,11 @@ int main() {
 }
 ```
 
-Expected result: 
-true
+Expected result: true
 
 ## Example 2
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     bool hasTicket = true;
@@ -34,8 +31,7 @@ int main() {
 }
 ```
 
-Expected result: 
-true
+Expected result: true
 
 ## Good habits
 
@@ -46,9 +42,7 @@ true
 
 ## Solved review questions
 
-1. **What is the key idea?** 
-A bool stores true or false
-.
+1. **What is the key idea?** The example applies use boolean values in simple rules to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -64,8 +58,7 @@ use boolean values in simple rules
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
-```
-cpp
+```cpp
 #include <iostream>
 int main() {
     int price = 45;
@@ -73,9 +66,9 @@ int main() {
 }
 ```
 
-Expected result: 
-true
+Expected result: true
 . Change an input or initializer and verify the new result.
 
 | Previous: [Chapter 043 - Build Boolean Expressions](043-build-boolean-expressions.md) | [All chapters](../README.md) | Next: [Chapter 045 - Choose an Action with a Condition](045-choose-an-action-with-a-condition.md) |
 | --- | --- | --- |
+
