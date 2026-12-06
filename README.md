@@ -83,6 +83,7 @@ Original beginner-friendly C++ study notes with examples, solved questions, exer
 - [Chapter 054 - Run a Loop at Least Once](chapters/054-run-a-loop-at-least-once.md)
 - [Chapter 055 - Repeat a Practical Task Until It Ends](chapters/055-repeat-a-practical-task-until-it-ends.md)
 - [Chapter 056 - Count Repetitions with a for Loop](chapters/056-count-repetitions-with-a-for-loop.md)
+- [Chapter 057 - Build a Grid with Nested Loops](chapters/057-build-a-grid-with-nested-loops.md)
 
 ## Study approach
 
