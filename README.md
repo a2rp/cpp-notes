@@ -136,3 +136,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 090 - Model a Problem with Objects](chapters/090-model-a-problem-with-objects.md)
 - [Chapter 091 - Define a Class and Create Objects](chapters/091-define-a-class-and-create-objects.md)
 - [Chapter 092 - Give a Class Useful Methods](chapters/092-give-a-class-useful-methods.md)
+- [Chapter 093 - Initialize Objects at Construction](chapters/093-initialize-objects-at-construction.md)
