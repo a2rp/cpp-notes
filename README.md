@@ -127,3 +127,4 @@ Read in order, type examples into a C++ source file, compile and run them, and a
 - [Chapter 084 - Share Records with Function Interfaces](chapters/084-share-records-with-function-interfaces.md)
 - [Chapter 085 - Compose Functions into a Practical Workflow](chapters/085-compose-functions-into-a-practical-workflow.md)
 - [Chapter 086 - Reuse a Function Name for Different Inputs](chapters/086-reuse-a-function-name-for-different-inputs.md)
+- [Chapter 087 - Understand Local and Global Scope](chapters/087-understand-local-and-global-scope.md)
