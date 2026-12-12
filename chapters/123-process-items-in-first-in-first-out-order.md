@@ -61,3 +61,7 @@ Expected result: 31 32 33
 
 | Previous: [Chapter 122 - Manage Recent Actions with a Stack](122-manage-recent-actions-with-a-stack.md) | [All chapters](../README.md) | Next: [Chapter 124 - Use a deque at Both Ends](124-use-a-deque-at-both-ends.md) |
 | --- | --- | --- |
+
+## References
+
+- [std::queue](https://en.cppreference.com/w/cpp/container/queue)

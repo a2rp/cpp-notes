@@ -61,3 +61,7 @@ Expected result: text alert
 
 | Previous: [Chapter 103 - Choose Inheritance Visibility](103-choose-inheritance-visibility.md) | [All chapters](../README.md) | Next: [Chapter 105 - Dispatch Overrides at Runtime](105-dispatch-overrides-at-runtime.md) |
 | --- | --- | --- |
+
+## References
+
+- [Virtual functions](https://en.cppreference.com/w/cpp/language/virtual)

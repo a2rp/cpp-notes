@@ -55,3 +55,7 @@ Expected result: Input 6 produces 36; negative input is rejected
 
 | Previous: [Chapter 113 - Handle Exceptional Conditions with Exceptions](113-handle-exceptional-conditions-with-exceptions.md) | [All chapters](../README.md) | Next: [Chapter 115 - Plan a Program Before Coding](115-plan-a-program-before-coding.md) |
 | --- | --- | --- |
+
+## References
+
+- [C++ Core Guidelines: preconditions](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-pre)

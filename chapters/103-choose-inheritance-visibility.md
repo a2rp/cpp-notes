@@ -62,3 +62,7 @@ Expected result: hello
 
 | Previous: [Chapter 102 - Combine More Than One Base Interface](102-combine-more-than-one-base-interface.md) | [All chapters](../README.md) | Next: [Chapter 104 - Use One Interface for Different Behaviors](104-use-one-interface-for-different-behaviors.md) |
 | --- | --- | --- |
+
+## References
+
+- [Base class access](https://en.cppreference.com/w/cpp/language/derived_class)

@@ -58,3 +58,7 @@ Expected result: All five assertions pass
 
 | Previous: [Chapter 116 - Turn Requirements into Clear Logic](116-turn-requirements-into-clear-logic.md) | [All chapters](../README.md) | Next: [Chapter 118 - Build a Small C++ Project from Parts](118-build-a-small-cpp-project-from-parts.md) |
 | --- | --- | --- |
+
+## References
+
+- [C++ Core Guidelines: testing](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-testing)

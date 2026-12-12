@@ -59,3 +59,7 @@ Expected result: undo link; undo paragraph; undo title
 
 | Previous: [Chapter 121 - Use list When Iterator Insertion Matters](121-use-list-when-iterator-insertion-matters.md) | [All chapters](../README.md) | Next: [Chapter 123 - Process Items in First-in-First-out Order](123-process-items-in-first-in-first-out-order.md) |
 | --- | --- | --- |
+
+## References
+
+- [std::stack](https://en.cppreference.com/w/cpp/container/stack)

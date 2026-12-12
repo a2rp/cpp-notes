@@ -60,3 +60,7 @@ Expected result: 3
 
 | Previous: [Chapter 112 - Trace a Bug with a Debugging Routine](112-trace-a-bug-with-a-debugging-routine.md) | [All chapters](../README.md) | Next: [Chapter 114 - Reject Invalid Input Before Use](114-reject-invalid-input-before-use.md) |
 | --- | --- | --- |
+
+## References
+
+- [Exceptions](https://en.cppreference.com/w/cpp/language/exceptions)

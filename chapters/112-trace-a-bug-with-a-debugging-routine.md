@@ -55,3 +55,7 @@ Expected result: after 0: 2; after 1: 5; after 2: 10
 
 | Previous: [Chapter 111 - Recognize Compile-Time and Runtime Errors](111-recognize-compile-time-and-runtime-errors.md) | [All chapters](../README.md) | Next: [Chapter 113 - Handle Exceptional Conditions with Exceptions](113-handle-exceptional-conditions-with-exceptions.md) |
 | --- | --- | --- |
+
+## References
+
+- [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)

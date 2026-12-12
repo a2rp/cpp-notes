@@ -58,3 +58,7 @@ Expected result: 5 0
 
 | Previous: [Chapter 115 - Plan a Program Before Coding](115-plan-a-program-before-coding.md) | [All chapters](../README.md) | Next: [Chapter 117 - Test Cases That Reveal Mistakes](117-test-cases-that-reveal-mistakes.md) |
 | --- | --- | --- |
+
+## References
+
+- [C++ Core Guidelines: interfaces](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-interfaces)

@@ -59,3 +59,7 @@ Expected result: 42
 
 | Previous: [Chapter 108 - Write Type-Independent Functions and Classes](108-write-type-independent-functions-and-classes.md) | [All chapters](../README.md) | Next: [Chapter 110 - Represent and Format Dates](110-represent-and-format-dates.md) |
 | --- | --- | --- |
+
+## References
+
+- [File stream classes](https://en.cppreference.com/w/cpp/io/basic_fstream)

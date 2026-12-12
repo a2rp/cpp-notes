@@ -60,3 +60,7 @@ Expected result: 101 150 203
 
 | Previous: [Chapter 118 - Build a Small C++ Project from Parts](118-build-a-small-cpp-project-from-parts.md) | [All chapters](../README.md) | Next: [Chapter 120 - Store a Growable Sequence with vector](120-store-a-growable-sequence-with-vector.md) |
 | --- | --- | --- |
+
+## References
+
+- [Containers library](https://en.cppreference.com/w/cpp/container)

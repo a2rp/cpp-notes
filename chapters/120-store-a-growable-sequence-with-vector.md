@@ -58,3 +58,7 @@ Expected result: 21
 
 | Previous: [Chapter 119 - Choose a Container for the Job](119-choose-a-container-for-the-job.md) | [All chapters](../README.md) | Next: [Chapter 121 - Use list When Iterator Insertion Matters](121-use-list-when-iterator-insertion-matters.md) |
 | --- | --- | --- |
+
+## References
+
+- [std::vector](https://en.cppreference.com/w/cpp/container/vector)

@@ -64,3 +64,7 @@ Expected result: scan; print
 
 | Previous: [Chapter 101 - Build an Inheritance Chain](101-build-an-inheritance-chain.md) | [All chapters](../README.md) | Next: [Chapter 103 - Choose Inheritance Visibility](103-choose-inheritance-visibility.md) |
 | --- | --- | --- |
+
+## References
+
+- [Multiple inheritance](https://en.cppreference.com/w/cpp/language/derived_class)

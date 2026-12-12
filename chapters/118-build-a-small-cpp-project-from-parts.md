@@ -61,3 +61,7 @@ Expected result: 2 done, 1 remaining
 
 | Previous: [Chapter 117 - Test Cases That Reveal Mistakes](117-test-cases-that-reveal-mistakes.md) | [All chapters](../README.md) | Next: [Chapter 119 - Choose a Container for the Job](119-choose-a-container-for-the-job.md) |
 | --- | --- | --- |
+
+## References
+
+- [CMake tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)

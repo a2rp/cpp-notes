@@ -61,3 +61,7 @@ Expected result: New message
 
 | Previous: [Chapter 105 - Dispatch Overrides at Runtime](105-dispatch-overrides-at-runtime.md) | [All chapters](../README.md) | Next: [Chapter 107 - Give a User Type Natural Operators](107-give-a-user-type-natural-operators.md) |
 | --- | --- | --- |
+
+## References
+
+- [Abstract classes](https://en.cppreference.com/w/cpp/language/abstract_class)

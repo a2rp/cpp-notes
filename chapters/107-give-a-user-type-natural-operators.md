@@ -61,3 +61,7 @@ Expected result: 4 3
 
 | Previous: [Chapter 106 - Define a Contract with Abstract Classes](106-define-a-contract-with-abstract-classes.md) | [All chapters](../README.md) | Next: [Chapter 108 - Write Type-Independent Functions and Classes](108-write-type-independent-functions-and-classes.md) |
 | --- | --- | --- |
+
+## References
+
+- [Operator overloading](https://en.cppreference.com/w/cpp/language/operators)

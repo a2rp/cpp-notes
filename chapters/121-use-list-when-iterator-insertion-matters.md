@@ -59,3 +59,7 @@ Expected result: Home Library Office
 
 | Previous: [Chapter 120 - Store a Growable Sequence with vector](120-store-a-growable-sequence-with-vector.md) | [All chapters](../README.md) | Next: [Chapter 122 - Manage Recent Actions with a Stack](122-manage-recent-actions-with-a-stack.md) |
 | --- | --- | --- |
+
+## References
+
+- [std::list](https://en.cppreference.com/w/cpp/container/list)

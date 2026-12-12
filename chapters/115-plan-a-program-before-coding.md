@@ -55,3 +55,7 @@ Expected result: 6 min 7 sec
 
 | Previous: [Chapter 114 - Reject Invalid Input Before Use](114-reject-invalid-input-before-use.md) | [All chapters](../README.md) | Next: [Chapter 116 - Turn Requirements into Clear Logic](116-turn-requirements-into-clear-logic.md) |
 | --- | --- | --- |
+
+## References
+
+- [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)

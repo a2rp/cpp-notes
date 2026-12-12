@@ -61,3 +61,7 @@ Expected result: card
 
 | Previous: [Chapter 104 - Use One Interface for Different Behaviors](104-use-one-interface-for-different-behaviors.md) | [All chapters](../README.md) | Next: [Chapter 106 - Define a Contract with Abstract Classes](106-define-a-contract-with-abstract-classes.md) |
 | --- | --- | --- |
+
+## References
+
+- [Virtual functions](https://en.cppreference.com/w/cpp/language/virtual)

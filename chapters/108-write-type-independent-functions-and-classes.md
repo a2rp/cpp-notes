@@ -63,3 +63,7 @@ Expected result: 12 ready
 
 | Previous: [Chapter 107 - Give a User Type Natural Operators](107-give-a-user-type-natural-operators.md) | [All chapters](../README.md) | Next: [Chapter 109 - Persist Data in Files](109-persist-data-in-files.md) |
 | --- | --- | --- |
+
+## References
+
+- [Templates](https://en.cppreference.com/w/cpp/language/templates)

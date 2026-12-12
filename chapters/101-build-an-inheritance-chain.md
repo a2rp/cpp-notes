@@ -64,3 +64,7 @@ Expected result: powered; washing; scheduled
 
 | Previous: [Chapter 100 - Reuse and Extend a Base Class](100-reuse-and-extend-a-base-class.md) | [All chapters](../README.md) | Next: [Chapter 102 - Combine More Than One Base Interface](102-combine-more-than-one-base-interface.md) |
 | --- | --- | --- |
+
+## References
+
+- [Derived classes](https://en.cppreference.com/w/cpp/language/derived_class)

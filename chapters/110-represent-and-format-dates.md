@@ -58,3 +58,7 @@ Expected result: 2024 2 29
 
 | Previous: [Chapter 109 - Persist Data in Files](109-persist-data-in-files.md) | [All chapters](../README.md) | Next: [Chapter 111 - Recognize Compile-Time and Runtime Errors](111-recognize-compile-time-and-runtime-errors.md) |
 | --- | --- | --- |
+
+## References
+
+- [Chrono library](https://en.cppreference.com/w/cpp/chrono)

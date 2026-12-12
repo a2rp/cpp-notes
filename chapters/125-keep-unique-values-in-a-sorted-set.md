@@ -61,3 +61,7 @@ Expected result: 101 204 305
 
 | Previous: [Chapter 124 - Use a deque at Both Ends](124-use-a-deque-at-both-ends.md) | [All chapters](../README.md) | Next: [Chapter 126 - Map Labels to Values](126-map-labels-to-values.md) |
 | --- | --- | --- |
+
+## References
+
+- [std::set](https://en.cppreference.com/w/cpp/container/set)

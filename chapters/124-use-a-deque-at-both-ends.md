@@ -61,3 +61,7 @@ Expected result: 4 3 2
 
 | Previous: [Chapter 123 - Process Items in First-in-First-out Order](123-process-items-in-first-in-first-out-order.md) | [All chapters](../README.md) | Next: [Chapter 125 - Keep Unique Values in a Sorted Set](125-keep-unique-values-in-a-sorted-set.md) |
 | --- | --- | --- |
+
+## References
+
+- [std::deque](https://en.cppreference.com/w/cpp/container/deque)

@@ -57,3 +57,7 @@ Expected result: 15
 
 | Previous: [Chapter 110 - Represent and Format Dates](110-represent-and-format-dates.md) | [All chapters](../README.md) | Next: [Chapter 112 - Trace a Bug with a Debugging Routine](112-trace-a-bug-with-a-debugging-routine.md) |
 | --- | --- | --- |
+
+## References
+
+- [C++ Core Guidelines: error handling](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-errors)
