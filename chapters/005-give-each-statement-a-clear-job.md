@@ -83,3 +83,6 @@ The result is `Perimeter: 16`. Each statement has one clear job, which makes the
 
 | Previous: [Chapter 004 - Read the Shape of a C++ Program](004-read-the-shape-of-a-cpp-program.md) | [All chapters](../README.md) | Next: [Chapter 006 - Send Useful Messages to the Console](006-send-useful-messages-to-the-console.md) |
 | --- | --- | --- |
+## References
+
+- [Statements](https://en.cppreference.com/w/cpp/language/statements)

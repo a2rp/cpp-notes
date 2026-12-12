@@ -74,5 +74,6 @@ Expected result: Asha 3 4.5
 
 | Previous: [Chapter 022 - Let the Compiler Deduce a Local Type](022-let-the-compiler-deduce-a-local-type.md) | [All chapters](../README.md) | Next: [Chapter 024 - Combine Values with C++ Operators](024-combine-values-with-c-operators.md) |
 | --- | --- | --- |
+## References
 
-
+- [C++ types](https://en.cppreference.com/w/cpp/language/types)

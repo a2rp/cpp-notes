@@ -67,5 +67,6 @@ Expected result: 14 20
 
 | Previous: [Chapter 023 - Match Program Types to Real Data](023-match-program-types-to-real-data.md) | [All chapters](../README.md) | Next: [Chapter 025 - Calculate with Arithmetic Operators](025-calculate-with-arithmetic-operators.md) |
 | --- | --- | --- |
+## References
 
-
+- [Operators](https://en.cppreference.com/w/cpp/language/expressions)

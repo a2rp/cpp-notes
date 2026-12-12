@@ -82,3 +82,6 @@ With these values, the total is `7.5`. The line break inside the output expressi
 
 | Previous: [Chapter 003 - Set Up and Run a C++ Program](003-set-up-and-run-a-cpp-program.md) | [All chapters](../README.md) | Next: [Chapter 005 - Give Each Statement a Clear Job](005-give-each-statement-a-clear-job.md) |
 | --- | --- | --- |
+## References
+
+- [The main function](https://en.cppreference.com/w/cpp/language/main_function)

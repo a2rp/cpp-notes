@@ -77,3 +77,6 @@ The result is `2 hours = 120 minutes = 7200 seconds`. Change `hours` to `1` and 
 
 | Previous: [Chapter 001 - Map Your First Steps into C++](001-map-your-first-steps-into-cpp.md) | [All chapters](../README.md) | Next: [Chapter 003 - Set Up and Run a C++ Program](003-set-up-and-run-a-cpp-program.md) |
 | --- | --- | --- |
+## References
+
+- [C++ overview and resources](https://en.cppreference.com/w/cpp/resources)

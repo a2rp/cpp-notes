@@ -84,3 +84,6 @@ The solution uses two output statements so each message appears on its own line.
 
 | Previous: [All chapters](../README.md) | [All chapters](../README.md) | Next: [Chapter 002 - Understand What C++ Can Do](002-understand-what-cpp-can-do.md) |
 | --- | --- | --- |
+## References
+
+- [C++ language reference](https://en.cppreference.com/w/cpp/language)

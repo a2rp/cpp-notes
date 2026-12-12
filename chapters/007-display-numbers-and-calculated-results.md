@@ -66,4 +66,6 @@ Expected result: Two labeled messages appear on separate lines.. Change one inpu
 
 | Previous: [Chapter 006 - Send Useful Messages to the Console](006-send-useful-messages-to-the-console.md) | [All chapters](../README.md) | Next: [Chapter 008 - Shape Console Output with New Lines](008-shape-console-output-with-new-lines.md) |
 | --- | --- | --- |
+## References
 
+- [Formatted output](https://en.cppreference.com/w/cpp/io/basic_ostream/operator_ltlt)

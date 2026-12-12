@@ -71,4 +71,6 @@ Expected result: 25. Change one input or initializer and check the new result.
 
 | Previous: [Chapter 011 - Declare Related Values Clearly](011-declare-related-values-clearly.md) | [All chapters](../README.md) | Next: [Chapter 013 - Protect Values That Should Not Change](013-protect-values-that-should-not-change.md) |
 | --- | --- | --- |
+## References
 
+- [C++ Core Guidelines: naming](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#nl-naming-and-layout-rules)

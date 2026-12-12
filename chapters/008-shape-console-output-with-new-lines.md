@@ -66,4 +66,6 @@ Expected result: Seats available: 18. Change one input or initializer and check 
 
 | Previous: [Chapter 007 - Display Numbers and Calculated Results](007-display-numbers-and-calculated-results.md) | [All chapters](../README.md) | Next: [Chapter 009 - Leave Helpful Notes in Source Code](009-leave-helpful-notes-in-source-code.md) |
 | --- | --- | --- |
+## References
 
+- [std::endl](https://en.cppreference.com/w/cpp/io/manip/endl)

@@ -74,4 +74,6 @@ Expected result: 15 120000. Change one input or initializer and check the new re
 
 | Previous: [Chapter 016 - Choose a Type That Matches the Value](016-choose-a-type-that-matches-the-value.md) | [All chapters](../README.md) | Next: [Chapter 018 - Represent Decimal Measurements Carefully](018-represent-decimal-measurements-carefully.md) |
 | --- | --- | --- |
+## References
 
+- [Integer types](https://en.cppreference.com/w/cpp/language/types)

@@ -74,4 +74,6 @@ Expected result: 20. Change one input or initializer and check the new result.
 
 | Previous: [Chapter 017 - Select Integer Types for Whole Numbers](017-select-integer-types-for-whole-numbers.md) | [All chapters](../README.md) | Next: [Chapter 019 - Store True-or-False Results](019-store-true-or-false-results.md) |
 | --- | --- | --- |
+## References
 
+- [Floating-point types](https://en.cppreference.com/w/cpp/language/types)

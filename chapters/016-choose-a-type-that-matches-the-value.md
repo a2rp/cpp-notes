@@ -74,4 +74,6 @@ Expected result: Shows text, a whole number, a decimal, a Boolean, and one chara
 
 | Previous: [Chapter 015 - Read Values Typed by the User](015-read-values-typed-by-the-user.md) | [All chapters](../README.md) | Next: [Chapter 017 - Select Integer Types for Whole Numbers](017-select-integer-types-for-whole-numbers.md) |
 | --- | --- | --- |
+## References
 
+- [C++ type system](https://en.cppreference.com/w/cpp/language/type)

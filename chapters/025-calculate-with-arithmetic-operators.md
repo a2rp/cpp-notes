@@ -70,5 +70,6 @@ Expected result: 15 true
 
 | Previous: [Chapter 024 - Combine Values with C++ Operators](024-combine-values-with-c-operators.md) | [All chapters](../README.md) | Next: [Chapter 026 - Update Values with Assignment Operators](026-update-values-with-assignment-operators.md) |
 | --- | --- | --- |
+## References
 
-
+- [Arithmetic operators](https://en.cppreference.com/w/cpp/language/operator_arithmetic)

@@ -76,3 +76,6 @@ Compile the file, run it, then edit the project name and rebuild. Rebuilding aft
 
 | Previous: [Chapter 002 - Understand What C++ Can Do](002-understand-what-cpp-can-do.md) | [All chapters](../README.md) | Next: [Chapter 004 - Read the Shape of a C++ Program](004-read-the-shape-of-a-cpp-program.md) |
 | --- | --- | --- |
+## References
+
+- [C++ compiler setup tutorial](https://www.learncpp.com/cpp-tutorial/introduction-to-cpp-development/)

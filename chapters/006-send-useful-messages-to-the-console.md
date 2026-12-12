@@ -66,4 +66,6 @@ Expected result: Total: 12. Change one input or initializer and check the new re
 
 | Previous: [Chapter 005 - Give Each Statement a Clear Job](005-give-each-statement-a-clear-job.md) | [All chapters](../README.md) | Next: [Chapter 007 - Display Numbers and Calculated Results](007-display-numbers-and-calculated-results.md) |
 | --- | --- | --- |
+## References
 
+- [std::cout](https://en.cppreference.com/w/cpp/io/cout)

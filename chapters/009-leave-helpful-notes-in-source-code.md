@@ -66,4 +66,6 @@ Expected result: Total: 12. Change one input or initializer and check the new re
 
 | Previous: [Chapter 008 - Shape Console Output with New Lines](008-shape-console-output-with-new-lines.md) | [All chapters](../README.md) | Next: [Chapter 010 - Store Information in Named Variables](010-store-information-in-named-variables.md) |
 | --- | --- | --- |
+## References
 
+- [Comments](https://en.cppreference.com/w/cpp/comment)

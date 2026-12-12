@@ -71,4 +71,6 @@ Expected result: c e. Change one input or initializer and check the new result.
 
 | Previous: [Chapter 020 - Represent a Single Character](020-represent-a-single-character.md) | [All chapters](../README.md) | Next: [Chapter 022 - Let the Compiler Deduce a Local Type](022-let-the-compiler-deduce-a-local-type.md) |
 | --- | --- | --- |
+## References
 
+- [std::string](https://en.cppreference.com/w/cpp/string/basic_string)

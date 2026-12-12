@@ -74,4 +74,6 @@ Expected result: Shows text, a whole number, a decimal, a Boolean, and one chara
 
 | Previous: [Chapter 021 - Store and Work with Text Values](021-store-and-work-with-text-values.md) | [All chapters](../README.md) | Next: [Chapter 023 - Match Program Types to Real Data](023-match-program-types-to-real-data.md) |
 | --- | --- | --- |
+## References
 
+- [Placeholder type specifiers](https://en.cppreference.com/w/cpp/language/auto)

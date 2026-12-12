@@ -74,4 +74,6 @@ Expected result: Shows text, a whole number, a decimal, a Boolean, and one chara
 
 | Previous: [Chapter 018 - Represent Decimal Measurements Carefully](018-represent-decimal-measurements-carefully.md) | [All chapters](../README.md) | Next: [Chapter 020 - Represent a Single Character](020-represent-a-single-character.md) |
 | --- | --- | --- |
+## References
 
+- [Boolean type](https://en.cppreference.com/w/cpp/language/types#Boolean_type)

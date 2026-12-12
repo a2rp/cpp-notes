@@ -74,4 +74,6 @@ Expected result: For input 4 2.5, the area is 10.. Change one input or initializ
 
 | Previous: [Chapter 014 - Model Everyday Information with Variables](014-model-everyday-information-with-variables.md) | [All chapters](../README.md) | Next: [Chapter 016 - Choose a Type That Matches the Value](016-choose-a-type-that-matches-the-value.md) |
 | --- | --- | --- |
+## References
 
+- [std::cin](https://en.cppreference.com/w/cpp/io/cin)

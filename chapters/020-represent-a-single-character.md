@@ -74,4 +74,6 @@ Expected result: 15 120000. Change one input or initializer and check the new re
 
 | Previous: [Chapter 019 - Store True-or-False Results](019-store-true-or-false-results.md) | [All chapters](../README.md) | Next: [Chapter 021 - Store and Work with Text Values](021-store-and-work-with-text-values.md) |
 | --- | --- | --- |
+## References
 
+- [Character types](https://en.cppreference.com/w/cpp/language/types#Character_types)

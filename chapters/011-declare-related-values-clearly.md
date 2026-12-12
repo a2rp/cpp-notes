@@ -71,4 +71,6 @@ Expected result: 180. Change one input or initializer and check the new result.
 
 | Previous: [Chapter 010 - Store Information in Named Variables](010-store-information-in-named-variables.md) | [All chapters](../README.md) | Next: [Chapter 012 - Choose Clear and Valid Variable Names](012-choose-clear-and-valid-variable-names.md) |
 | --- | --- | --- |
+## References
 
+- [Declarations](https://eel.is/c++draft/dcl.dcl)

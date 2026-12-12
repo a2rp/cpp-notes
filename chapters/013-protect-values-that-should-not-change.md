@@ -71,4 +71,6 @@ Expected result: Mina completed 4. Change one input or initializer and check the
 
 | Previous: [Chapter 012 - Choose Clear and Valid Variable Names](012-choose-clear-and-valid-variable-names.md) | [All chapters](../README.md) | Next: [Chapter 014 - Model Everyday Information with Variables](014-model-everyday-information-with-variables.md) |
 | --- | --- | --- |
+## References
 
+- [cv type qualifiers](https://en.cppreference.com/w/cpp/language/cv)

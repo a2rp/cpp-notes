@@ -71,4 +71,6 @@ Expected result: Mina completed 4. Change one input or initializer and check the
 
 | Previous: [Chapter 009 - Leave Helpful Notes in Source Code](009-leave-helpful-notes-in-source-code.md) | [All chapters](../README.md) | Next: [Chapter 011 - Declare Related Values Clearly](011-declare-related-values-clearly.md) |
 | --- | --- | --- |
+## References
 
+- [Variables](https://en.cppreference.com/w/cpp/language/identifiers)

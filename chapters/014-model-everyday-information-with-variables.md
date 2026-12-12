@@ -71,4 +71,6 @@ Expected result: 180. Change one input or initializer and check the new result.
 
 | Previous: [Chapter 013 - Protect Values That Should Not Change](013-protect-values-that-should-not-change.md) | [All chapters](../README.md) | Next: [Chapter 015 - Read Values Typed by the User](015-read-values-typed-by-the-user.md) |
 | --- | --- | --- |
+## References
 
+- [Fundamental types](https://en.cppreference.com/w/cpp/language/types)
