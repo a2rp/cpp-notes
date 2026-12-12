@@ -42,7 +42,8 @@ Expected result: 14 20
 
 ## Solved review questions
 
-1. **What is the key idea?** The example applies compare values and read the result to a C++ program.
+1. **What is the key idea?** The example applies compare values and read the result
+ to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -51,7 +52,8 @@ Expected result: 14 20
 1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 15 true.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate compare values and read the result
+## Solved coding challenge: Demonstrate compare values and read the result
+
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -72,3 +74,8 @@ Expected result: 15 true
 | --- | --- | --- |
 
 
+
+
+## References
+
+- [Comparison operators](https://en.cppreference.com/w/cpp/language/operator_comparison)

@@ -45,7 +45,8 @@ Expected result: Asha 3 4.5
 
 ## Solved review questions
 
-1. **What is the key idea?** The example applies convert values between types to a C++ program.
+1. **What is the key idea?** The example applies convert values between types
+ to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -54,7 +55,8 @@ Expected result: Asha 3 4.5
 1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: B true.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate convert values between types
+## Solved coding challenge: Demonstrate convert values between types
+
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -74,3 +76,8 @@ Expected result: B true
 | --- | --- | --- |
 
 
+
+
+## References
+
+- [Explicit type conversion](https://en.cppreference.com/w/cpp/language/explicit_cast)

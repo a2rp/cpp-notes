@@ -47,7 +47,8 @@ Expected result: Excellent
 
 ## Solved review questions
 
-1. **What is the key idea?** The example applies handle the alternative with else to a C++ program.
+1. **What is the key idea?** The example applies handle the alternative with else
+ to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -56,7 +57,8 @@ Expected result: Excellent
 1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: Settings.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate handle the alternative with else
+## Solved coding challenge: Demonstrate handle the alternative with else
+
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -79,3 +81,8 @@ Expected result: Settings
 | --- | --- | --- |
 
 
+
+
+## References
+
+- [if statement](https://en.cppreference.com/w/cpp/language/if)

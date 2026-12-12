@@ -42,7 +42,8 @@ Expected result: true
 
 ## Solved review questions
 
-1. **What is the key idea?** The example applies use boolean values in simple rules to a C++ program.
+1. **What is the key idea?** The example applies use boolean values in simple rules
+ to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -51,7 +52,8 @@ Expected result: true
 1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: true.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate use boolean values in simple rules
+## Solved coding challenge: Demonstrate use boolean values in simple rules
+
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -70,3 +72,8 @@ Expected result: true
 | --- | --- | --- |
 
 
+
+
+## References
+
+- [Boolean literals](https://en.cppreference.com/w/cpp/language/bool_literal)
