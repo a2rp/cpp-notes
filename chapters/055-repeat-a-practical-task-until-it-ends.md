@@ -42,7 +42,8 @@ Expected result: 1 2 3
 
 ## Solved review questions
 
-1. **What is the key idea?** The example applies repeat a practical task until it ends to a C++ program.
+1. **What is the key idea?** The example applies repeat a practical task until it ends
+ to a C++ program.
 2. **What should you predict before running an example?** Its result and the values each operation uses.
 3. **Why change one input at a time?** It reveals which value caused the output to change.
 
@@ -51,7 +52,8 @@ Expected result: 1 2 3
 1. **Exercise: What does Example 1 show?** It applies this chapter idea; expected result: 3 2 1 Go!.
 2. **Exercise: How can you test another case?** Change one initializer, run again, and trace its effect on the result.
 
-## Solved coding challenge: Demonstrate repeat a practical task until it ends
+## Solved coding challenge: Demonstrate repeat a practical task until it ends
+
 
 Write a compact program that demonstrates the topic. One complete solution is:
 
@@ -71,3 +73,7 @@ Expected result: 3 2 1 Go!
 | --- | --- | --- |
 
 
+
+## References
+
+- [do-while loop](https://en.cppreference.com/w/cpp/language/do)

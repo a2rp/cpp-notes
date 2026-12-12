@@ -69,3 +69,7 @@ The result is 80. The matching delete[] releases the complete array.
 
 | Previous: [Chapter 074 - Understand the Lifetime of Dynamic Objects](074-understand-the-lifetime-of-dynamic-objects.md) | [All chapters](../README.md) | Next: [Chapter 076 - Manage Ownership with Smart Pointers](076-manage-ownership-with-smart-pointers.md) |
 | --- | --- | --- |
+
+## References
+
+- [new-expression](https://en.cppreference.com/w/cpp/language/new)
