@@ -63,3 +63,7 @@ Expected result: Lamp 40
 
 | Previous: [Chapter 083 - Pass Array Data into a Function](083-pass-array-data-into-a-function.md) | [All chapters](../README.md) | Next: [Chapter 085 - Create a Lambda Function](089-create-a-small-lambda-function.md) |
 | --- | --- | --- |
+
+## References
+
+- [Classes and structs](https://en.cppreference.com/w/cpp/language/class)

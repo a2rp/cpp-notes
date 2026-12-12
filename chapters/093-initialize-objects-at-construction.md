@@ -59,3 +59,7 @@ Expected result: 21.5
 
 | Previous: [Chapter 092 - Give a Class Useful Methods](092-give-a-class-useful-methods.md) | [All chapters](../README.md) | Next: [Chapter 094 - Offer Multiple Ways to Construct an Object](094-offer-multiple-ways-to-construct-an-object.md) |
 | --- | --- | --- |
+
+## References
+
+- [Constructors](https://en.cppreference.com/w/cpp/language/constructor)

@@ -58,3 +58,7 @@ Expected result: created; using item; destroyed
 
 | Previous: [Chapter 094 - Offer Multiple Ways to Construct an Object](094-offer-multiple-ways-to-construct-an-object.md) | [All chapters](../README.md) | Next: [Chapter 096 - Refer to the Current Object](096-refer-to-the-current-object.md) |
 | --- | --- | --- |
+
+## References
+
+- [Destructors](https://en.cppreference.com/w/cpp/language/destructor)

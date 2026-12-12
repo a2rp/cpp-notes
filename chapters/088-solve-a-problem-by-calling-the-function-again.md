@@ -58,3 +58,7 @@ Expected result: 3 2 1 Go!
 
 | Previous: [Chapter 087 - Understand Local and Global Scope](087-understand-local-and-global-scope.md) | [All chapters](../README.md) | Next: [Chapter 089 - Create a Small Lambda Function](089-create-a-small-lambda-function.md) |
 | --- | --- | --- |
+
+## References
+
+- [Recursion](https://en.cppreference.com/w/cpp/language/recursion)

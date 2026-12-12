@@ -56,3 +56,7 @@ Expected result: 12 4
 
 | Previous: [Chapter 086 - Reuse a Function Name for Different Inputs](086-reuse-a-function-name-for-different-inputs.md) | [All chapters](../README.md) | Next: [Chapter 088 - Solve a Problem by Calling the Function Again](088-solve-a-problem-by-calling-the-function-again.md) |
 | --- | --- | --- |
+
+## References
+
+- [Scope](https://en.cppreference.com/w/cpp/language/scope)

@@ -58,3 +58,7 @@ Expected result: 3 hours
 
 | Previous: [Chapter 079 - Give Parameters Useful Defaults](079-give-parameters-useful-defaults.md) | [All chapters](../README.md) | Next: [Chapter 081 - Return a Result to the Caller](081-return-a-result-to-the-caller.md) |
 | --- | --- | --- |
+
+## References
+
+- [Function parameters](https://en.cppreference.com/w/cpp/language/function)

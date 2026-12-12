@@ -60,3 +60,7 @@ Expected result: (2, 7)
 
 | Previous: [Chapter 098 - Protect State Behind a Safe Interface](098-protect-state-behind-a-safe-interface.md) | [All chapters](../README.md) | Next: [Chapter 100 - Reuse and Extend a Base Class](100-reuse-and-extend-a-base-class.md) |
 | --- | --- | --- |
+
+## References
+
+- [Friend declaration](https://en.cppreference.com/w/cpp/language/friend)

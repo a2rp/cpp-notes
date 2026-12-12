@@ -58,3 +58,7 @@ Expected result: 40
 
 | Previous: [Chapter 091 - Define a Class and Create Objects](091-define-a-class-and-create-objects.md) | [All chapters](../README.md) | Next: [Chapter 093 - Initialize Objects at Construction](093-initialize-objects-at-construction.md) |
 | --- | --- | --- |
+
+## References
+
+- [Member functions](https://en.cppreference.com/w/cpp/language/member_functions)

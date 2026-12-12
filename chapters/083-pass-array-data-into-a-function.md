@@ -58,3 +58,7 @@ Expected result: 4
 
 | Previous: [Chapter 082 - Let a Function Update a Caller's Value](082-let-a-function-update-a-callers-value.md) | [All chapters](../README.md) | Next: [Chapter 084 - Share Records with Function Interfaces](084-share-records-with-function-interfaces.md) |
 | --- | --- | --- |
+
+## References
+
+- [Function parameters and arrays](https://en.cppreference.com/w/cpp/language/array)

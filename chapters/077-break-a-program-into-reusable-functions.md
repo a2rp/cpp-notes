@@ -58,3 +58,7 @@ Expected result: 1. View plants; 2. Exit
 
 | Previous: [Chapter 076 - Manage Ownership with Smart Pointers](076-manage-ownership-with-smart-pointers.md) | [All chapters](../README.md) | Next: [Chapter 078 - Pass Information into a Function](078-pass-information-into-a-function.md) |
 | --- | --- | --- |
+
+## References
+
+- [Functions](https://en.cppreference.com/w/cpp/language/functions)

@@ -59,3 +59,7 @@ Expected result: 0 12
 
 | Previous: [Chapter 093 - Initialize Objects at Construction](093-initialize-objects-at-construction.md) | [All chapters](../README.md) | Next: [Chapter 095 - Release Resources When Objects End](095-release-resources-when-objects-end.md) |
 | --- | --- | --- |
+
+## References
+
+- [Constructors](https://en.cppreference.com/w/cpp/language/constructor)

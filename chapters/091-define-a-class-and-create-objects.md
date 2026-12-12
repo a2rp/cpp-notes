@@ -59,3 +59,7 @@ Expected result: Visitor
 
 | Previous: [Chapter 090 - Model a Problem with Objects](090-model-a-problem-with-objects.md) | [All chapters](../README.md) | Next: [Chapter 092 - Give a Class Useful Methods](092-give-a-class-useful-methods.md) |
 | --- | --- | --- |
+
+## References
+
+- [Classes and structs](https://en.cppreference.com/w/cpp/language/class)

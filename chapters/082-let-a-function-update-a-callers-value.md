@@ -59,3 +59,7 @@ Expected result: 9 3
 
 | Previous: [Chapter 081 - Return a Result to the Caller](081-return-a-result-to-the-caller.md) | [All chapters](../README.md) | Next: [Chapter 083 - Pass Array Data into a Function](083-pass-array-data-into-a-function.md) |
 | --- | --- | --- |
+
+## References
+
+- [Reference parameters](https://en.cppreference.com/w/cpp/language/reference)

@@ -60,3 +60,7 @@ Expected result: Small C++ Guide: 180 pages
 
 | Previous: [Chapter 089 - Create a Small Lambda Function](089-create-a-small-lambda-function.md) | [All chapters](../README.md) | Next: [Chapter 091 - Define a Class and Create Objects](091-define-a-class-and-create-objects.md) |
 | --- | --- | --- |
+
+## References
+
+- [Classes and structs](https://en.cppreference.com/w/cpp/language/class)

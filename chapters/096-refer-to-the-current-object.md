@@ -58,3 +58,7 @@ Expected result: 24
 
 | Previous: [Chapter 095 - Release Resources When Objects End](095-release-resources-when-objects-end.md) | [All chapters](../README.md) | Next: [Chapter 097 - Control Public and Private Access](097-control-public-and-private-access.md) |
 | --- | --- | --- |
+
+## References
+
+- [this pointer](https://en.cppreference.com/w/cpp/language/this)

@@ -58,3 +58,7 @@ Expected result: true
 
 | Previous: [Chapter 096 - Create a Small Lambda Function](089-create-a-small-lambda-function.md) | [All chapters](../README.md) | Next: [Chapter 098 - Protect State Behind a Safe Interface](098-protect-state-behind-a-safe-interface.md) |
 | --- | --- | --- |
+
+## References
+
+- [Access specifiers](https://en.cppreference.com/w/cpp/language/access)

@@ -58,3 +58,7 @@ Expected result: 91
 
 | Previous: [Chapter 080 - Coordinate Multiple Function Inputs](080-coordinate-multiple-function-inputs.md) | [All chapters](../README.md) | Next: [Chapter 082 - Let a Function Update a Caller's Value](082-let-a-function-update-a-callers-value.md) |
 | --- | --- | --- |
+
+## References
+
+- [Return statement](https://en.cppreference.com/w/cpp/language/return)

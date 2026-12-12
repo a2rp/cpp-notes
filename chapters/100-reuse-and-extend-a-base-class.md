@@ -61,3 +61,7 @@ Expected result: moving; 7
 
 | Previous: [Chapter 099 - Grant a Function Specific Access](099-grant-a-function-specific-access.md) | [All chapters](../README.md) | Next: [Chapter 101 - Build an Inheritance Chain](101-build-an-inheritance-chain.md) |
 | --- | --- | --- |
+
+## References
+
+- [Derived classes](https://en.cppreference.com/w/cpp/language/derived_class)

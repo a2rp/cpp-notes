@@ -59,3 +59,7 @@ Expected result: 9 3 2
 
 | Previous: [Chapter 088 - Solve a Problem by Calling the Function Again](088-solve-a-problem-by-calling-the-function-again.md) | [All chapters](../README.md) | Next: [Chapter 090 - Model a Problem with Objects](090-model-a-problem-with-objects.md) |
 | --- | --- | --- |
+
+## References
+
+- [Lambda expressions](https://en.cppreference.com/w/cpp/language/lambda)

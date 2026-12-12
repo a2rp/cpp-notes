@@ -60,3 +60,7 @@ Expected result: Welcome, Guest; Welcome, Asha
 
 | Previous: [Chapter 078 - Pass Information into a Function](078-pass-information-into-a-function.md) | [All chapters](../README.md) | Next: [Chapter 080 - Coordinate Multiple Function Inputs](080-coordinate-multiple-function-inputs.md) |
 | --- | --- | --- |
+
+## References
+
+- [Default arguments](https://en.cppreference.com/w/cpp/language/default_arguments)

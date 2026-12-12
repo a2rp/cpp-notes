@@ -58,3 +58,7 @@ Expected result: 75 false
 
 | Previous: [Chapter 097 - Control Public and Private Access](097-control-public-and-private-access.md) | [All chapters](../README.md) | Next: [Chapter 099 - Grant a Function Specific Access](099-grant-a-function-specific-access.md) |
 | --- | --- | --- |
+
+## References
+
+- [Access specifiers](https://en.cppreference.com/w/cpp/language/access)

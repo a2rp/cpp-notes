@@ -60,3 +60,7 @@ Expected result: Tea: 14 in stock
 
 | Previous: [Chapter 077 - Break a Program into Reusable Functions](077-break-a-program-into-reusable-functions.md) | [All chapters](../README.md) | Next: [Chapter 079 - Give Parameters Useful Defaults](079-give-parameters-useful-defaults.md) |
 | --- | --- | --- |
+
+## References
+
+- [Function parameters](https://en.cppreference.com/w/cpp/language/function)

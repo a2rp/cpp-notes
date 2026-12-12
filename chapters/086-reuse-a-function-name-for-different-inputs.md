@@ -62,3 +62,7 @@ Expected result: 2000 68
 
 | Previous: [Chapter 085 - Compose Functions into a Practical Workflow](085-compose-functions-into-a-practical-workflow.md) | [All chapters](../README.md) | Next: [Chapter 087 - Understand Local and Global Scope](087-understand-local-and-global-scope.md) |
 | --- | --- | --- |
+
+## References
+
+- [Function overloading](https://en.cppreference.com/w/cpp/language/overload_resolution)

@@ -60,3 +60,7 @@ Expected result: 84
 
 | Previous: [Chapter 084 - Create a Lambda Function](089-create-a-small-lambda-function.md) | [All chapters](../README.md) | Next: [Chapter 086 - Reuse a Function Name for Different Inputs](086-reuse-a-function-name-for-different-inputs.md) |
 | --- | --- | --- |
+
+## References
+
+- [Functions](https://en.cppreference.com/w/cpp/language/functions)

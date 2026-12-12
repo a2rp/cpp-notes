@@ -73,3 +73,7 @@ Expected result: 90
 | --- | --- | --- |
 
 
+
+## References
+
+- [std::unique_ptr](https://en.cppreference.com/w/cpp/memory/unique_ptr)
