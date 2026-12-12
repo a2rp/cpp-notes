@@ -154,3 +154,7 @@ Expected result: `4 boundary checks passed`.
 
 | Previous: [Chapter 138 - Use Modern C++ Type and Compile-Time Tools](138-use-modern-cpp-type-and-compile-time-tools.md) | [All chapters](../README.md) | Next: [All chapters](../README.md) |
 | --- | --- | --- |
+
+## References
+
+- [C++ Core Guidelines: testing](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-testing)

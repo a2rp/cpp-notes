@@ -61,3 +61,7 @@ Expected result: 5 8
 
 | Previous: [Chapter 129 - Move Through a Container with Iterators](129-move-through-a-container-with-iterators.md) | [All chapters](../README.md) | Next: [Chapter 131 - Keep Names Organized with Namespaces](131-keep-names-organized-with-namespaces.md) |
 | --- | --- | --- |
+
+## References
+
+- [Algorithms library](https://en.cppreference.com/w/cpp/algorithm)

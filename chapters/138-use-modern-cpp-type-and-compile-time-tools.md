@@ -147,3 +147,7 @@ Expected result: `Detailed view, max 100`.
 
 | Previous: [Chapter 137 - Choose Useful Standard Library Types](137-choose-useful-standard-library-types.md) | [All chapters](../README.md) | Next: [Chapter 139 - Verify Programs with Warnings and Tests](139-verify-programs-with-warnings-and-tests.md) |
 | --- | --- | --- |
+
+## References
+
+- [Type traits](https://en.cppreference.com/w/cpp/meta)

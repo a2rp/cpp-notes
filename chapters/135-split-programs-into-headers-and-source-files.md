@@ -162,3 +162,7 @@ Expected result: `Welcome, Asha`
 
 | Previous: [Chapter 134 - Read Standard Library Declarations with Confidence](134-read-standard-library-declarations-with-confidence.md) | [All chapters](../README.md) | Next: [Chapter 136 - Copy and Move Objects Safely](136-copy-and-move-objects-safely.md) |
 | --- | --- | --- |
+
+## References
+
+- [One-definition rule](https://en.cppreference.com/w/cpp/language/definition)

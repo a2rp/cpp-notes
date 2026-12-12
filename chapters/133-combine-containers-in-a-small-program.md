@@ -61,3 +61,7 @@ Expected result: bag 1; book 2; pen 1
 
 | Previous: [Chapter 132 - Choose Practical Standard Library Tools](132-choose-practical-standard-library-tools.md) | [All chapters](../README.md) | Next: [Chapter 134 - Read Standard Library Declarations with Confidence](134-read-standard-library-declarations-with-confidence.md) |
 | --- | --- | --- |
+
+## References
+
+- [Containers library](https://en.cppreference.com/w/cpp/container)

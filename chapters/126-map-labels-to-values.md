@@ -61,3 +61,7 @@ Expected result: a:3 b:1 n:2
 
 | Previous: [Chapter 125 - Keep Unique Values in a Sorted Set](125-keep-unique-values-in-a-sorted-set.md) | [All chapters](../README.md) | Next: [Chapter 127 - Look Up Values with an unordered_map](127-look-up-values-with-an-unordered-map.md) |
 | --- | --- | --- |
+
+## References
+
+- [std::map](https://en.cppreference.com/w/cpp/container/map)

@@ -60,3 +60,7 @@ Expected result: found 75
 
 | Previous: [Chapter 128 - Track Membership with an unordered_set](128-track-membership-with-an-unordered-set.md) | [All chapters](../README.md) | Next: [Chapter 130 - Solve Common Tasks with Standard Algorithms](130-solve-common-tasks-with-standard-algorithms.md) |
 | --- | --- | --- |
+
+## References
+
+- [Iterators library](https://en.cppreference.com/w/cpp/iterator)

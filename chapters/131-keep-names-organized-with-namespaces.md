@@ -58,3 +58,7 @@ Expected result: 20
 
 | Previous: [Chapter 130 - Solve Common Tasks with Standard Algorithms](130-solve-common-tasks-with-standard-algorithms.md) | [All chapters](../README.md) | Next: [Chapter 132 - Choose Practical Standard Library Tools](132-choose-practical-standard-library-tools.md) |
 | --- | --- | --- |
+
+## References
+
+- [Namespaces](https://en.cppreference.com/w/cpp/language/namespace)

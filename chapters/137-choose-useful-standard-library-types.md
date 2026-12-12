@@ -189,3 +189,7 @@ Expected result: `6 3 1`. The priority queue prints retained scores from largest
 
 | Previous: [Chapter 136 - Copy and Move Objects Safely](136-copy-and-move-objects-safely.md) | [All chapters](../README.md) | Next: [Chapter 138 - Use Modern C++ Type and Compile-Time Tools](138-use-modern-cpp-type-and-compile-time-tools.md) |
 | --- | --- | --- |
+
+## References
+
+- [C++ standard library](https://en.cppreference.com/w/cpp/standard_library)

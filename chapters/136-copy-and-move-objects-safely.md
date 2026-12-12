@@ -114,3 +114,7 @@ Expected result: `21 22 23`.
 
 | Previous: [Chapter 135 - Split Programs into Headers and Source Files](135-split-programs-into-headers-and-source-files.md) | [All chapters](../README.md) | Next: [Chapter 137 - Choose Useful Standard Library Types](137-choose-useful-standard-library-types.md) |
 | --- | --- | --- |
+
+## References
+
+- [Copy constructors](https://en.cppreference.com/w/cpp/language/copy_constructor)

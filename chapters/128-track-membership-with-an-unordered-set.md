@@ -59,3 +59,7 @@ Expected result: 3 true
 
 | Previous: [Chapter 127 - Look Up Values with an unordered_map](127-look-up-values-with-an-unordered-map.md) | [All chapters](../README.md) | Next: [Chapter 129 - Move Through a Container with Iterators](129-move-through-a-container-with-iterators.md) |
 | --- | --- | --- |
+
+## References
+
+- [std::unordered_set](https://en.cppreference.com/w/cpp/container/unordered_set)

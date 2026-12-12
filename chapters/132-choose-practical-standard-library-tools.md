@@ -62,3 +62,7 @@ Expected result: 1 2 4
 
 | Previous: [Chapter 131 - Keep Names Organized with Namespaces](131-keep-names-organized-with-namespaces.md) | [All chapters](../README.md) | Next: [Chapter 133 - Combine Containers in a Small Program](133-combine-containers-in-a-small-program.md) |
 | --- | --- | --- |
+
+## References
+
+- [C++ standard library](https://en.cppreference.com/w/cpp/standard_library)

@@ -59,3 +59,7 @@ Expected result: 3
 
 | Previous: [Chapter 126 - Map Labels to Values](126-map-labels-to-values.md) | [All chapters](../README.md) | Next: [Chapter 128 - Track Membership with an unordered_set](128-track-membership-with-an-unordered-set.md) |
 | --- | --- | --- |
+
+## References
+
+- [std::unordered_map](https://en.cppreference.com/w/cpp/container/unordered_map)
